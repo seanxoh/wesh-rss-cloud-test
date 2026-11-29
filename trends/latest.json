@@ -6,214 +6,198 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-11-28T19:58:41.389Z",
-  "runId": "46183917160",
+  "capturedAt": "2026-11-29T07:22:15.925Z",
+  "runId": "46237671054",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 154557414,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-11-27",
+      "sourceDate": "2026-11-28",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "cowboys vs eagles",
+          "query": "bronson reed",
           "rank": 1
         },
         {
-          "query": "eagles vs cowboys",
+          "query": "broncos vs steelers",
           "rank": 2
         },
         {
-          "query": "broncos vs steelers",
+          "query": "real madrid alavés",
           "rank": 3
         },
         {
-          "query": "chiefs vs bills",
+          "query": "peahen",
           "rank": 4
         },
         {
-          "query": "bills vs chiefs",
+          "query": "earthquake now",
           "rank": 5
         },
         {
-          "query": "bears vs lions",
+          "query": "alice walker",
           "rank": 6
         },
         {
-          "query": "peahen",
+          "query": "sheaf",
           "rank": 7
         },
         {
-          "query": "alice walker",
+          "query": "michigan vs ohio state",
           "rank": 8
         },
         {
-          "query": "pachuca guadalajara",
+          "query": "ohio state vs michigan",
           "rank": 9
         },
         {
-          "query": "sheaf",
+          "query": "real madrid vs alavés",
           "rank": 10
         },
         {
-          "query": "joe milton",
+          "query": "earthquake los angeles",
           "rank": 11
         },
         {
-          "query": "pachuca vs guadalajara",
+          "query": "earthquake",
           "rank": 12
         },
         {
-          "query": "nebraska vs iowa",
+          "query": "lakers vs spurs",
           "rank": 13
         },
         {
-          "query": "ms state vs ole miss",
+          "query": "lsu vs arkansas",
           "rank": 14
         },
         {
-          "query": "cowboys",
+          "query": "p. j. gallagher",
           "rank": 15
         },
         {
-          "query": "cowboys game",
+          "query": "texas vs texas a&m",
           "rank": 16
         },
         {
-          "query": "ibuprofen recall",
+          "query": "heat vs knicks",
           "rank": 17
         },
         {
-          "query": "eagles",
+          "query": "florida vs florida state",
           "rank": 18
         },
         {
-          "query": "spurs vs trail blazers",
+          "query": "earthquake near me",
           "rank": 19
         },
         {
-          "query": "monterrey américa",
+          "query": "notre dame vs syracuse",
           "rank": 20
         },
         {
-          "query": "rams vs packers",
+          "query": "chiefs vs bills",
           "rank": 21
         },
         {
-          "query": "chiefs",
+          "query": "boston college vs miami fl",
           "rank": 22
         },
         {
-          "query": "packers vs rams",
+          "query": "nebraska vs iowa",
           "rank": 23
         },
         {
-          "query": "eagles game",
+          "query": "bills vs chiefs",
           "rank": 24
         },
         {
-          "query": "miranda lambert",
+          "query": "south carolina vs clemson",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-11-27",
+      "sourceDate": "2026-11-28",
       "table": "top_terms",
       "terms": [
         {
-          "query": "steelers",
-          "rank": 1
-        },
-        {
-          "query": "amazon",
-          "rank": 2
-        },
-        {
-          "query": "florida vs florida state",
+          "query": "earthquake today",
           "rank": 3
         },
         {
-          "query": "nottm forest vs chelsea",
+          "query": "osu vs michigan",
           "rank": 5
         },
         {
-          "query": "costco",
-          "rank": 7
+          "query": "georgia tech vs georgia",
+          "rank": 6
         },
         {
-          "query": "avalanche vs wild",
+          "query": "oklahoma vs missouri",
           "rank": 8
         },
         {
-          "query": "andrea stewart cousins",
+          "query": "ucf vs colorado",
           "rank": 9
         },
         {
-          "query": "jojo siwa",
+          "query": "penn state vs maryland",
           "rank": 10
         },
         {
-          "query": "michael halterman",
-          "rank": 11
-        },
-        {
-          "query": "air force vs new mexico",
-          "rank": 12
-        },
-        {
-          "query": "nd state vs sjsu",
+          "query": "louisville vs kentucky",
           "rank": 13
         },
         {
-          "query": "konstantin lifschitz",
+          "query": "canada–united states border",
           "rank": 14
         },
         {
-          "query": "ncaa football today",
+          "query": "retirement age",
           "rank": 15
         },
         {
-          "query": "stars vs blues",
+          "query": "mi state vs rutgers",
           "rank": 16
         },
         {
-          "query": "deb fischer",
+          "query": "cincinnati vs byu",
           "rank": 17
         },
         {
-          "query": "kevin o'leary",
+          "query": "virginia vs virginia tech",
           "rank": 18
         },
         {
-          "query": "mammoth",
+          "query": "usc ucla",
           "rank": 19
         },
         {
-          "query": "red wings vs blue jackets",
+          "query": "kansas state vs iowa state",
           "rank": 20
         },
         {
-          "query": "panthers vs capitals",
+          "query": "psg vs lorient",
           "rank": 21
         },
         {
-          "query": "canucks vs flyers",
+          "query": "jeremiah smith",
           "rank": 22
         },
         {
-          "query": "golden knights vs sharks",
+          "query": "man utd vs brentford",
           "rank": 23
         },
         {
-          "query": "app state vs south alabama",
+          "query": "real madrid vs",
           "rank": 24
         },
         {
-          "query": "kirby bumpus",
+          "query": "clemson vs south carolina",
           "rank": 25
         }
       ]

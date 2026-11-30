@@ -6,15 +6,15 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-11-29T20:28:54.557Z",
-  "runId": "46306719761",
+  "capturedAt": "2026-11-30T08:14:52.301Z",
+  "runId": "46380016828",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 156458016,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-11-28",
+      "sourceDate": "2026-11-29",
       "table": "top_rising_terms",
       "terms": [
         {
@@ -22,7 +22,7 @@
           "rank": 1
         },
         {
-          "query": "broncos vs steelers",
+          "query": "earthquake now",
           "rank": 2
         },
         {
@@ -30,174 +30,182 @@
           "rank": 3
         },
         {
-          "query": "peahen",
+          "query": "earthquake los angeles",
           "rank": 4
         },
         {
-          "query": "earthquake now",
+          "query": "auburn vs alabama",
           "rank": 5
         },
         {
-          "query": "alice walker",
+          "query": "alabama vs auburn",
           "rank": 6
         },
         {
-          "query": "sheaf",
+          "query": "earthquake",
           "rank": 7
         },
         {
-          "query": "michigan vs ohio state",
+          "query": "deportivo barcelona",
           "rank": 8
         },
         {
-          "query": "ohio state vs michigan",
+          "query": "falcons vs vikings",
           "rank": 9
         },
         {
-          "query": "real madrid vs alavés",
+          "query": "la earthquake",
           "rank": 10
         },
         {
-          "query": "earthquake los angeles",
+          "query": "manticore",
           "rank": 11
         },
         {
-          "query": "earthquake",
+          "query": "real madrid vs alavés",
           "rank": 12
         },
         {
-          "query": "lakers vs spurs",
+          "query": "mike love",
           "rank": 13
         },
         {
-          "query": "lsu vs arkansas",
+          "query": "giants vs colts",
           "rank": 14
         },
         {
-          "query": "p. j. gallagher",
+          "query": "ravens vs texans",
           "rank": 15
         },
         {
-          "query": "texas vs texas a&m",
+          "query": "manticore meaning",
           "rank": 16
         },
         {
-          "query": "heat vs knicks",
+          "query": "earthquake today",
           "rank": 17
         },
         {
-          "query": "florida vs florida state",
+          "query": "washington vs oregon",
           "rank": 18
         },
         {
-          "query": "earthquake near me",
+          "query": "michigan vs ohio state",
           "rank": 19
         },
         {
-          "query": "notre dame vs syracuse",
+          "query": "ohio state vs michigan",
           "rank": 20
         },
         {
-          "query": "chiefs vs bills",
+          "query": "saints vs bengals",
           "rank": 21
         },
         {
-          "query": "boston college vs miami fl",
+          "query": "sou meaning",
           "rank": 22
         },
         {
-          "query": "nebraska vs iowa",
+          "query": "sou",
           "rank": 23
         },
         {
-          "query": "bills vs chiefs",
+          "query": "belcher",
           "rank": 24
         },
         {
-          "query": "south carolina vs clemson",
+          "query": "seahawks vs 49ers",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-11-28",
+      "sourceDate": "2026-11-29",
       "table": "top_terms",
       "terms": [
         {
-          "query": "earthquake today",
-          "rank": 3
+          "query": "patriots vs chargers",
+          "rank": 4
         },
         {
-          "query": "osu vs michigan",
+          "query": "jets vs dolphins",
           "rank": 5
         },
         {
-          "query": "georgia tech vs georgia",
-          "rank": 6
+          "query": "commanders vs cardinals",
+          "rank": 7
         },
         {
-          "query": "oklahoma vs missouri",
+          "query": "celtics vs spurs",
           "rank": 8
         },
         {
-          "query": "ucf vs colorado",
+          "query": "titans vs jaguars",
           "rank": 9
         },
         {
-          "query": "penn state vs maryland",
+          "query": "lakers vs grizzlies",
           "rank": 10
         },
         {
-          "query": "louisville vs kentucky",
+          "query": "heat vs cavaliers",
+          "rank": 11
+        },
+        {
+          "query": "deportivo vs barcelona",
+          "rank": 12
+        },
+        {
+          "query": "mac jones",
           "rank": 13
         },
         {
-          "query": "canada–united states border",
+          "query": "seahawks",
           "rank": 14
         },
         {
-          "query": "retirement age",
+          "query": "spain elections",
           "rank": 15
         },
         {
-          "query": "mi state vs rutgers",
+          "query": "luis arraez",
           "rank": 16
         },
         {
-          "query": "cincinnati vs byu",
+          "query": "como vs juventus",
           "rank": 17
         },
         {
-          "query": "virginia vs virginia tech",
+          "query": "texans",
           "rank": 18
         },
         {
-          "query": "usc ucla",
+          "query": "delta",
           "rank": 19
         },
         {
-          "query": "kansas state vs iowa state",
+          "query": "wild vs blackhawks",
           "rank": 20
         },
         {
-          "query": "psg vs lorient",
+          "query": "flood watch",
           "rank": 21
         },
         {
-          "query": "jeremiah smith",
+          "query": "vikings nfl standings",
           "rank": 22
         },
         {
-          "query": "man utd vs brentford",
+          "query": "real sociedad - sevilla",
           "rank": 23
         },
         {
-          "query": "real madrid vs",
+          "query": "black friday cyber monday deals",
           "rank": 24
         },
         {
-          "query": "clemson vs south carolina",
+          "query": "como - juventus",
           "rank": 25
         }
       ]

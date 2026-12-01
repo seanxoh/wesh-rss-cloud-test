@@ -6,11 +6,11 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-11-30T08:14:52.301Z",
-  "runId": "46380016828",
+  "capturedAt": "2026-12-01T01:57:19.074Z",
+  "runId": "46557344209",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 156458016,
+  "bytesProcessed": 0,
   "lists": [
     {
       "type": "RISING",

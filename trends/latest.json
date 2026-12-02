@@ -6,206 +6,222 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-01T01:57:19.074Z",
-  "runId": "46557344209",
+  "capturedAt": "2026-12-02T02:20:00.637Z",
+  "runId": "46794201463",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 169621420,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-11-29",
+      "sourceDate": "2026-11-30",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "bronson reed",
+          "query": "raiders vs browns",
           "rank": 1
         },
         {
-          "query": "earthquake now",
+          "query": "seahawks vs 49ers",
           "rank": 2
         },
         {
-          "query": "real madrid alavés",
+          "query": "49ers vs seahawks",
           "rank": 3
         },
         {
-          "query": "earthquake los angeles",
+          "query": "manticore",
           "rank": 4
         },
         {
-          "query": "auburn vs alabama",
+          "query": "mike love",
           "rank": 5
         },
         {
-          "query": "alabama vs auburn",
+          "query": "deportivo barcelona",
           "rank": 6
         },
         {
-          "query": "earthquake",
+          "query": "falcons vs vikings",
           "rank": 7
         },
         {
-          "query": "deportivo barcelona",
+          "query": "manticore meaning",
           "rank": 8
         },
         {
-          "query": "falcons vs vikings",
+          "query": "farthing",
           "rank": 9
         },
         {
-          "query": "la earthquake",
+          "query": "giants vs colts",
           "rank": 10
         },
         {
-          "query": "manticore",
+          "query": "patriots vs chargers",
           "rank": 11
         },
         {
-          "query": "real madrid vs alavés",
+          "query": "ravens vs texans",
           "rank": 12
         },
         {
-          "query": "mike love",
+          "query": "sou",
           "rank": 13
         },
         {
-          "query": "giants vs colts",
+          "query": "sou meaning",
           "rank": 14
         },
         {
-          "query": "ravens vs texans",
+          "query": "commanders vs cardinals",
           "rank": 15
         },
         {
-          "query": "manticore meaning",
+          "query": "saints vs bengals",
           "rank": 16
         },
         {
-          "query": "earthquake today",
+          "query": "flood watch",
           "rank": 17
         },
         {
-          "query": "washington vs oregon",
+          "query": "louise's trattoria chain closes",
           "rank": 18
         },
         {
-          "query": "michigan vs ohio state",
+          "query": "deshaun watson",
           "rank": 19
         },
         {
-          "query": "ohio state vs michigan",
+          "query": "jets vs dolphins",
           "rank": 20
         },
         {
-          "query": "saints vs bengals",
+          "query": "arsenal vs man city",
           "rank": 21
         },
         {
-          "query": "sou meaning",
+          "query": "deshaun watson injury",
           "rank": 22
         },
         {
-          "query": "sou",
+          "query": "hawks vs knicks",
           "rank": 23
         },
         {
-          "query": "belcher",
+          "query": "zorro",
           "rank": 24
         },
         {
-          "query": "seahawks vs 49ers",
+          "query": "browns",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-11-29",
+      "sourceDate": "2026-11-30",
       "table": "top_terms",
       "terms": [
         {
-          "query": "patriots vs chargers",
+          "query": "jamar cain",
+          "rank": 1
+        },
+        {
+          "query": "social security benefits",
+          "rank": 2
+        },
+        {
+          "query": "star wars starfighter",
+          "rank": 3
+        },
+        {
+          "query": "hippopotamus",
           "rank": 4
         },
         {
-          "query": "jets vs dolphins",
+          "query": "ftc",
           "rank": 5
         },
         {
-          "query": "commanders vs cardinals",
+          "query": "mtg banned and restricted announcement",
+          "rank": 6
+        },
+        {
+          "query": "cancer",
           "rank": 7
         },
         {
-          "query": "celtics vs spurs",
+          "query": "fortnite infinite",
           "rank": 8
         },
         {
-          "query": "titans vs jaguars",
+          "query": "mike norvell",
           "rank": 9
         },
         {
-          "query": "lakers vs grizzlies",
+          "query": "gleyber torres",
           "rank": 10
         },
         {
-          "query": "heat vs cavaliers",
+          "query": "mexico earthquake",
           "rank": 11
         },
         {
-          "query": "deportivo vs barcelona",
+          "query": "the summer i turned pretty movie",
           "rank": 12
         },
         {
-          "query": "mac jones",
+          "query": "clay holmes",
           "rank": 13
         },
         {
-          "query": "seahawks",
+          "query": "apple music replay 2026",
           "rank": 14
         },
         {
-          "query": "spain elections",
+          "query": "cagliari vs milan",
           "rank": 15
         },
         {
-          "query": "luis arraez",
+          "query": "daulton varsho",
           "rank": 16
         },
         {
-          "query": "como vs juventus",
+          "query": "michigan",
           "rank": 17
         },
         {
-          "query": "texans",
+          "query": "dunkin code",
           "rank": 18
         },
         {
-          "query": "delta",
+          "query": "tax break",
           "rank": 19
         },
         {
-          "query": "wild vs blackhawks",
+          "query": "rcd espanyol - getafe",
           "rank": 20
         },
         {
-          "query": "flood watch",
+          "query": "johnny depp",
           "rank": 21
         },
         {
-          "query": "vikings nfl standings",
+          "query": "grand theft auto online",
           "rank": 22
         },
         {
-          "query": "real sociedad - sevilla",
+          "query": "jauan jennings",
           "rank": 23
         },
         {
-          "query": "black friday cyber monday deals",
+          "query": "voltron movie",
           "rank": 24
         },
         {
-          "query": "como - juventus",
+          "query": "deportation",
           "rank": 25
         }
       ]

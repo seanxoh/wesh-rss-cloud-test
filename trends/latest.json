@@ -6,222 +6,218 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-02T02:20:00.637Z",
-  "runId": "46794201463",
+  "capturedAt": "2026-12-03T07:11:54.386Z",
+  "runId": "47055942473",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 169621420,
+  "bytesProcessed": 179286338,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-11-30",
+      "sourceDate": "2026-12-02",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "raiders vs browns",
+          "query": "michael caine",
           "rank": 1
         },
         {
-          "query": "seahawks vs 49ers",
+          "query": "warren buffett",
           "rank": 2
         },
         {
-          "query": "49ers vs seahawks",
+          "query": "haloti ngata",
           "rank": 3
         },
         {
-          "query": "manticore",
+          "query": "warren buffet",
           "rank": 4
         },
         {
-          "query": "mike love",
+          "query": "plotz",
           "rank": 5
         },
         {
-          "query": "deportivo barcelona",
+          "query": "real sociedad real madrid",
           "rank": 6
         },
         {
-          "query": "falcons vs vikings",
+          "query": "kyle kennedy spinal cord injury",
           "rank": 7
         },
         {
-          "query": "manticore meaning",
+          "query": "nme",
           "rank": 8
         },
         {
-          "query": "farthing",
+          "query": "parcells",
           "rank": 9
         },
         {
-          "query": "giants vs colts",
+          "query": "michael caine movies",
           "rank": 10
         },
         {
-          "query": "patriots vs chargers",
+          "query": "real sociedad vs real madrid",
           "rank": 11
         },
         {
-          "query": "ravens vs texans",
+          "query": "warren buffett cause of death",
           "rank": 12
         },
         {
-          "query": "sou",
+          "query": "southern california floods",
           "rank": 13
         },
         {
-          "query": "sou meaning",
+          "query": "barcelona atlético madrid",
           "rank": 14
         },
         {
-          "query": "commanders vs cardinals",
+          "query": "barcelona vs atlético",
           "rank": 15
         },
         {
-          "query": "saints vs bengals",
+          "query": "knicks vs bulls",
           "rank": 16
         },
         {
-          "query": "flood watch",
+          "query": "warren buffett net worth",
           "rank": 17
         },
         {
-          "query": "louise's trattoria chain closes",
+          "query": "panthers vs buccaneers",
           "rank": 18
         },
         {
-          "query": "deshaun watson",
+          "query": "grizzlies vs 76ers",
           "rank": 19
         },
         {
-          "query": "jets vs dolphins",
+          "query": "jazz vs warriors",
           "rank": 20
         },
         {
-          "query": "arsenal vs man city",
+          "query": "kyle francis kennedy",
           "rank": 21
         },
         {
-          "query": "deshaun watson injury",
+          "query": "pacers vs cavaliers",
           "rank": 22
         },
         {
-          "query": "hawks vs knicks",
+          "query": "spotify wrapped 2026",
           "rank": 23
         },
         {
-          "query": "zorro",
+          "query": "spotify wrapped",
           "rank": 24
         },
         {
-          "query": "browns",
+          "query": "timberwolves vs trail blazers",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-11-30",
+      "sourceDate": "2026-12-02",
       "table": "top_terms",
       "terms": [
         {
-          "query": "jamar cain",
+          "query": "barcelona - atlético madrid",
           "rank": 1
         },
         {
-          "query": "social security benefits",
-          "rank": 2
-        },
-        {
-          "query": "star wars starfighter",
+          "query": "newcastle vs man utd",
           "rank": 3
         },
         {
-          "query": "hippopotamus",
+          "query": "chi mcbride",
           "rank": 4
         },
         {
-          "query": "ftc",
+          "query": "brentford vs arsenal",
           "rank": 5
         },
         {
-          "query": "mtg banned and restricted announcement",
+          "query": "trump iran",
           "rank": 6
         },
         {
-          "query": "cancer",
+          "query": "find my audio twin",
           "rank": 7
         },
         {
-          "query": "fortnite infinite",
+          "query": "man city vs leeds",
           "rank": 8
         },
         {
-          "query": "mike norvell",
+          "query": "fc barcelona vs atlético madrid standings",
           "rank": 9
         },
         {
-          "query": "gleyber torres",
+          "query": "liverpool vs sunderland",
           "rank": 10
         },
         {
-          "query": "mexico earthquake",
+          "query": "chelsea vs palace",
           "rank": 11
         },
         {
-          "query": "the summer i turned pretty movie",
+          "query": "maceo parker",
           "rank": 12
         },
         {
-          "query": "clay holmes",
+          "query": "america is running out of uncrustables",
           "rank": 13
         },
         {
-          "query": "apple music replay 2026",
+          "query": "parcells word",
           "rank": 14
         },
         {
-          "query": "cagliari vs milan",
+          "query": "aston villa vs everton",
           "rank": 15
         },
         {
-          "query": "daulton varsho",
+          "query": "premier league standings",
           "rank": 16
         },
         {
-          "query": "michigan",
+          "query": "supreme court ar 15",
           "rank": 17
         },
         {
-          "query": "dunkin code",
+          "query": "ford recalls carbon monoxide",
           "rank": 18
         },
         {
-          "query": "tax break",
+          "query": "balun",
           "rank": 19
         },
         {
-          "query": "rcd espanyol - getafe",
+          "query": "dan houser",
           "rank": 20
         },
         {
-          "query": "johnny depp",
+          "query": "real sociedad vs real madrid standings",
           "rank": 21
         },
         {
-          "query": "grand theft auto online",
+          "query": "arnold schwarzenegger heather milligan nyc",
           "rank": 22
         },
         {
-          "query": "jauan jennings",
+          "query": "crm stock",
           "rank": 23
         },
         {
-          "query": "voltron movie",
+          "query": "como vs cremonese",
           "rank": 24
         },
         {
-          "query": "deportation",
+          "query": "vikings jj mccarthy trade report",
           "rank": 25
         }
       ]

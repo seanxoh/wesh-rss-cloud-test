@@ -6,222 +6,210 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-05T20:26:55.103Z",
-  "runId": "47565448505",
+  "capturedAt": "2026-12-06T07:27:44.924Z",
+  "runId": "47622969960",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 167657787,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-04",
+      "sourceDate": "2026-12-05",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "chiefs vs rams",
+          "query": "jawn",
           "rank": 1
         },
         {
-          "query": "rams vs chiefs",
+          "query": "wake forest vs miami",
           "rank": 2
         },
         {
-          "query": "jawn",
+          "query": "calder sculpture",
           "rank": 3
         },
         {
-          "query": "monterrey guadalajara",
+          "query": "wake forest vs miami fl",
           "rank": 4
         },
         {
-          "query": "jawn definition",
+          "query": "barcelona vs celta",
           "rank": 5
         },
         {
-          "query": "wizards vs heat",
+          "query": "texas tech vs utah",
           "rank": 6
         },
         {
-          "query": "monterrey vs guadalajara",
+          "query": "spurs vs mavericks",
           "rank": 7
         },
         {
-          "query": "rams",
+          "query": "texas vs georgia",
           "rank": 8
         },
         {
-          "query": "chiefs",
+          "query": "barcelona celta de vigo",
           "rank": 9
         },
         {
-          "query": "cannes",
+          "query": "georgia vs texas",
           "rank": 10
         },
         {
-          "query": "kc standings nfl",
+          "query": "cress",
           "rank": 11
         },
         {
-          "query": "knicks vs bucks",
+          "query": "man utd vs coventry",
           "rank": 12
         },
         {
-          "query": "cavaliers vs bulls",
+          "query": "jawn definition",
           "rank": 13
         },
         {
-          "query": "raptors vs spurs",
+          "query": "76ers vs hawks",
           "rank": 14
         },
         {
-          "query": "chiefs game",
+          "query": "chiefs vs rams",
           "rank": 15
         },
         {
-          "query": "chivas vs monterrey",
+          "query": "cannes",
           "rank": 16
         },
         {
-          "query": "lieu",
+          "query": "wake forest",
           "rank": 17
         },
         {
-          "query": "thursday night football",
+          "query": "utah football",
           "rank": 18
         },
         {
-          "query": "lil wayne",
+          "query": "texas tech football",
           "rank": 19
         },
         {
-          "query": "mark chesnutt",
+          "query": "kc standings nfl",
           "rank": 20
         },
         {
-          "query": "jazz vs trail blazers",
+          "query": "college football today",
           "rank": 21
         },
         {
-          "query": "gabrielle mooney",
+          "query": "wake forest football",
           "rank": 22
         },
         {
-          "query": "kansas city chiefs",
+          "query": "monterrey vs guadalajara",
           "rank": 23
         },
         {
-          "query": "chivas",
+          "query": "chelsea vs liverpool",
           "rank": 24
         },
         {
-          "query": "chi mcbride",
+          "query": "egyptian pyramids",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-04",
+      "sourceDate": "2026-12-05",
       "table": "top_terms",
       "terms": [
         {
-          "query": "john bolton",
-          "rank": 1
-        },
-        {
-          "query": "toulouse vs psg",
+          "query": "sec championship",
           "rank": 2
         },
         {
-          "query": "jaime pressly",
-          "rank": 3
-        },
-        {
-          "query": "llbean exiting japanese retail market",
+          "query": "barcelona - celta de vigo",
           "rank": 4
         },
         {
-          "query": "toulouse - psg",
+          "query": "marlyne barrett",
           "rank": 5
         },
         {
-          "query": "leo conlon cruise ship",
+          "query": "fortnite",
           "rank": 6
         },
         {
-          "query": "iran news",
+          "query": "brentford vs man city",
           "rank": 7
         },
         {
-          "query": "johnson wen",
+          "query": "tornado watch",
           "rank": 8
         },
         {
-          "query": "alavés - rcd espanyol",
-          "rank": 9
-        },
-        {
-          "query": "alavés vs espanyol",
+          "query": "execution by firing squad",
           "rank": 10
         },
         {
-          "query": "elko new market",
+          "query": "warren buffett family holiday gifts",
           "rank": 11
         },
         {
-          "query": "josh hart",
+          "query": "texas georgia game",
           "rank": 12
         },
         {
-          "query": "panic carefully",
+          "query": "usa vs mexico",
           "rank": 13
         },
         {
-          "query": "bologna vs roma",
+          "query": "nvidia cofounder curtis priem sold shares",
           "rank": 14
         },
         {
-          "query": "frank martin",
+          "query": "ufc fight night",
           "rank": 15
         },
         {
-          "query": "al nassr",
+          "query": "chernobyl fungus",
           "rank": 16
         },
         {
-          "query": "utah vs texas tech",
+          "query": "gunner stockton",
           "rank": 17
         },
         {
-          "query": "chip kelly",
+          "query": "red wings vs bruins",
           "rank": 18
         },
         {
-          "query": "bayern vs paderborn",
+          "query": "capitals vs flames",
           "rank": 19
         },
         {
-          "query": "jeremy renner",
+          "query": "rock musician",
           "rank": 20
         },
         {
-          "query": "jax state vs liberty",
+          "query": "digital foundry gta 6 analysis",
           "rank": 21
         },
         {
-          "query": "ohio state bowl game",
+          "query": "saturday night live amanda seyfried; don toliver",
           "rank": 22
         },
         {
-          "query": "millennium prize problems status update",
+          "query": "is nate frazier playing today",
           "rank": 23
         },
         {
-          "query": "boyd baire",
+          "query": "alabama a&m vs prairie view",
           "rank": 24
         },
         {
-          "query": "la nación",
+          "query": "estados unidos",
           "rank": 25
         }
       ]

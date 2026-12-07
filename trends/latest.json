@@ -6,210 +6,178 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-06T20:28:17.682Z",
-  "runId": "47697810200",
+  "capturedAt": "2026-12-07T08:03:08.720Z",
+  "runId": "47776844903",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 135226449,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-05",
+      "sourceDate": "2026-12-06",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "jawn",
+          "query": "athletic real madrid",
           "rank": 1
         },
         {
-          "query": "wake forest vs miami",
+          "query": "49ers vs giants",
           "rank": 2
         },
         {
-          "query": "calder sculpture",
+          "query": "marlyne barrett",
           "rank": 3
         },
         {
-          "query": "wake forest vs miami fl",
+          "query": "georgia vs texas",
           "rank": 4
         },
         {
-          "query": "barcelona vs celta",
+          "query": "texas vs georgia",
           "rank": 5
         },
         {
-          "query": "texas tech vs utah",
+          "query": "packers vs saints",
           "rank": 6
         },
         {
-          "query": "spurs vs mavericks",
+          "query": "bengals vs browns",
           "rank": 7
         },
         {
-          "query": "texas vs georgia",
+          "query": "calder sculpture",
           "rank": 8
         },
         {
-          "query": "barcelona celta de vigo",
+          "query": "jaguars vs bears",
           "rank": 9
         },
         {
-          "query": "georgia vs texas",
+          "query": "ucla vs indiana",
           "rank": 10
         },
         {
-          "query": "cress",
+          "query": "athletic vs real madrid",
           "rank": 11
         },
         {
-          "query": "man utd vs coventry",
+          "query": "lions vs falcons",
           "rank": 12
         },
         {
-          "query": "jawn definition",
+          "query": "barcelona vs celta",
           "rank": 13
         },
         {
-          "query": "76ers vs hawks",
+          "query": "wake forest vs miami fl",
           "rank": 14
         },
         {
-          "query": "chiefs vs rams",
+          "query": "cress",
           "rank": 15
         },
         {
-          "query": "cannes",
+          "query": "eagles vs cardinals",
           "rank": 16
         },
         {
-          "query": "wake forest",
+          "query": "barcelona celta de vigo",
           "rank": 17
         },
         {
-          "query": "utah football",
+          "query": "commanders vs titans",
           "rank": 18
         },
         {
-          "query": "texas tech football",
+          "query": "bills vs patriots",
           "rank": 19
         },
         {
-          "query": "kc standings nfl",
+          "query": "chargers vs buccaneers",
           "rank": 20
         },
         {
-          "query": "college football today",
+          "query": "dolphins vs broncos",
           "rank": 21
         },
         {
-          "query": "wake forest football",
+          "query": "celtics vs pistons",
           "rank": 22
         },
         {
-          "query": "monterrey vs guadalajara",
+          "query": "panthers vs vikings",
           "rank": 23
         },
         {
-          "query": "chelsea vs liverpool",
+          "query": "spurs vs mavericks",
           "rank": 24
         },
         {
-          "query": "egyptian pyramids",
+          "query": "man utd vs coventry",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-05",
+      "sourceDate": "2026-12-06",
       "table": "top_terms",
       "terms": [
         {
-          "query": "sec championship",
-          "rank": 2
-        },
-        {
-          "query": "barcelona - celta de vigo",
-          "rank": 4
-        },
-        {
-          "query": "marlyne barrett",
-          "rank": 5
-        },
-        {
-          "query": "fortnite",
-          "rank": 6
-        },
-        {
-          "query": "brentford vs man city",
+          "query": "atlético vs betis",
           "rank": 7
         },
         {
-          "query": "tornado watch",
-          "rank": 8
-        },
-        {
-          "query": "execution by firing squad",
-          "rank": 10
-        },
-        {
-          "query": "warren buffett family holiday gifts",
-          "rank": 11
-        },
-        {
-          "query": "texas georgia game",
-          "rank": 12
-        },
-        {
-          "query": "usa vs mexico",
+          "query": "gibbs injury",
           "rank": 13
         },
         {
-          "query": "nvidia cofounder curtis priem sold shares",
+          "query": "giants vs 49ers",
           "rank": 14
         },
         {
-          "query": "ufc fight night",
+          "query": "grand theft auto 6 player retention",
           "rank": 15
         },
         {
-          "query": "chernobyl fungus",
+          "query": "jayden daniels injury",
           "rank": 16
         },
         {
-          "query": "gunner stockton",
+          "query": "wizards vs knicks",
           "rank": 17
         },
         {
-          "query": "red wings vs bruins",
+          "query": "bowl games 2026",
           "rank": 18
         },
         {
-          "query": "capitals vs flames",
+          "query": "spurs vs arsenal",
           "rank": 19
         },
         {
-          "query": "rock musician",
+          "query": "suns vs rockets",
           "rank": 20
         },
         {
-          "query": "digital foundry gta 6 analysis",
+          "query": "titans",
           "rank": 21
         },
         {
-          "query": "saturday night live amanda seyfried; don toliver",
+          "query": "atletico madrid",
           "rank": 22
         },
         {
-          "query": "is nate frazier playing today",
+          "query": "carson schwesinger",
           "rank": 23
         },
         {
-          "query": "alabama a&m vs prairie view",
+          "query": "kalen deboer",
           "rank": 24
         },
         {
-          "query": "estados unidos",
+          "query": "cfp",
           "rank": 25
         }
       ]

@@ -6,35 +6,35 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-08T01:57:02.723Z",
-  "runId": "47966784065",
+  "capturedAt": "2026-12-08T18:18:59.154Z",
+  "runId": "48128643437",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 174683260,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-06",
+      "sourceDate": "2026-12-07",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "athletic real madrid",
+          "query": "texans vs steelers",
           "rank": 1
         },
         {
-          "query": "49ers vs giants",
+          "query": "bills vs patriots",
           "rank": 2
         },
         {
-          "query": "marlyne barrett",
+          "query": "athletic real madrid",
           "rank": 3
         },
         {
-          "query": "georgia vs texas",
+          "query": "eagles vs cardinals",
           "rank": 4
         },
         {
-          "query": "texas vs georgia",
+          "query": "49ers vs giants",
           "rank": 5
         },
         {
@@ -42,47 +42,47 @@
           "rank": 6
         },
         {
-          "query": "bengals vs browns",
+          "query": "panthers vs vikings",
           "rank": 7
         },
         {
-          "query": "calder sculpture",
+          "query": "missive",
           "rank": 8
         },
         {
-          "query": "jaguars vs bears",
+          "query": "bengals vs browns",
           "rank": 9
         },
         {
-          "query": "ucla vs indiana",
+          "query": "dolphins vs broncos",
           "rank": 10
         },
         {
-          "query": "athletic vs real madrid",
+          "query": "jaguars vs bears",
           "rank": 11
         },
         {
-          "query": "lions vs falcons",
+          "query": "iger",
           "rank": 12
         },
         {
-          "query": "barcelona vs celta",
+          "query": "lions vs falcons",
           "rank": 13
         },
         {
-          "query": "wake forest vs miami fl",
+          "query": "athletic vs real madrid",
           "rank": 14
         },
         {
-          "query": "cress",
+          "query": "lakers vs thunder",
           "rank": 15
         },
         {
-          "query": "eagles vs cardinals",
+          "query": "anther",
           "rank": 16
         },
         {
-          "query": "barcelona celta de vigo",
+          "query": "chargers vs buccaneers",
           "rank": 17
         },
         {
@@ -90,94 +90,138 @@
           "rank": 18
         },
         {
-          "query": "bills vs patriots",
+          "query": "wizards vs knicks",
           "rank": 19
         },
         {
-          "query": "chargers vs buccaneers",
+          "query": "verizon retiring legacy phone service",
           "rank": 20
         },
         {
-          "query": "dolphins vs broncos",
+          "query": "texans",
           "rank": 21
         },
         {
-          "query": "celtics vs pistons",
+          "query": "diode",
           "rank": 22
         },
         {
-          "query": "panthers vs vikings",
+          "query": "steelers game",
           "rank": 23
         },
         {
-          "query": "spurs vs mavericks",
+          "query": "steelers",
           "rank": 24
         },
         {
-          "query": "man utd vs coventry",
+          "query": "patriots",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-06",
+      "sourceDate": "2026-12-07",
       "table": "top_terms",
       "terms": [
         {
-          "query": "atlético vs betis",
+          "query": "country singer jeanne pruett passes",
+          "rank": 1
+        },
+        {
+          "query": "golden globe nominations",
+          "rank": 2
+        },
+        {
+          "query": "rock musician",
+          "rank": 3
+        },
+        {
+          "query": "michael consuelos",
+          "rank": 4
+        },
+        {
+          "query": "mike mcdaniel",
+          "rank": 5
+        },
+        {
+          "query": "why are flags at half mast today",
+          "rank": 6
+        },
+        {
+          "query": "mindy kaling",
           "rank": 7
         },
         {
-          "query": "gibbs injury",
+          "query": "emmanuel clase",
+          "rank": 8
+        },
+        {
+          "query": "c n n news",
+          "rank": 9
+        },
+        {
+          "query": "presley walker gerber",
+          "rank": 10
+        },
+        {
+          "query": "avalanche vs islanders",
+          "rank": 11
+        },
+        {
+          "query": "government shutdown",
+          "rank": 12
+        },
+        {
+          "query": "prison escape",
           "rank": 13
         },
         {
-          "query": "giants vs 49ers",
+          "query": "virgil a miller",
           "rank": 14
         },
         {
-          "query": "grand theft auto 6 player retention",
+          "query": "ford vehicle fire risk recall",
           "rank": 15
         },
         {
-          "query": "jayden daniels injury",
+          "query": "ruby franke",
           "rank": 16
         },
         {
-          "query": "wizards vs knicks",
+          "query": "john walsh accenture",
           "rank": 17
         },
         {
-          "query": "bowl games 2026",
+          "query": "playstation portal model release news",
           "rank": 18
         },
         {
-          "query": "spurs vs arsenal",
+          "query": "sevilla vs málaga",
           "rank": 19
         },
         {
-          "query": "suns vs rockets",
+          "query": "canned vegetables",
           "rank": 20
         },
         {
-          "query": "titans",
+          "query": "uncle nearest",
           "rank": 21
         },
         {
-          "query": "atletico madrid",
+          "query": "austin simmons",
           "rank": 22
         },
         {
-          "query": "carson schwesinger",
+          "query": "leo conlon",
           "rank": 23
         },
         {
-          "query": "kalen deboer",
+          "query": "pryce tracy",
           "rank": 24
         },
         {
-          "query": "cfp",
+          "query": "olympic figure skater alice cook",
           "rank": 25
         }
       ]

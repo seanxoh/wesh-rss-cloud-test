@@ -6,11 +6,11 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-09T11:15:07.756Z",
-  "runId": "48289438193",
+  "capturedAt": "2026-12-10T02:58:02.084Z",
+  "runId": "48460669049",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 155773410,
+  "bytesProcessed": 168722498,
   "lists": [
     {
       "type": "RISING",
@@ -18,67 +18,67 @@
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "spoonerism",
+          "query": "arsenal real madrid",
           "rank": 1
         },
         {
-          "query": "barcelona vs man city",
+          "query": "arsenal vs real madrid",
           "rank": 2
         },
         {
-          "query": "barcelona manchester city",
+          "query": "spoonerism",
           "rank": 3
         },
         {
-          "query": "cowboys vs seahawks",
+          "query": "barcelona vs man city",
           "rank": 4
         },
         {
-          "query": "frank miller",
+          "query": "spurs vs grizzlies",
           "rank": 5
         },
         {
-          "query": "warriors vs pelicans",
+          "query": "frank miller",
           "rank": 6
         },
         {
-          "query": "man utd vs rb leipzig",
+          "query": "alan jackson",
           "rank": 7
         },
         {
-          "query": "nfl standings cowboys",
+          "query": "barcelona manchester city",
           "rank": 8
         },
         {
-          "query": "aston villa vs psg",
+          "query": "social security card replacement all states",
           "rank": 9
         },
         {
-          "query": "uefa champions league",
+          "query": "celtics vs hawks",
           "rank": 10
         },
         {
-          "query": "champions league",
+          "query": "cowboys vs seahawks",
           "rank": 11
         },
         {
-          "query": "psg",
+          "query": "palmeiras toluca",
           "rank": 12
         },
         {
-          "query": "seahawks",
+          "query": "warriors vs pelicans",
           "rank": 13
         },
         {
-          "query": "barcelona",
+          "query": "uefa champions league",
           "rank": 14
         },
         {
-          "query": "cowboys",
+          "query": "champions league",
           "rank": 15
         },
         {
-          "query": "social security payment schedule december 2026",
+          "query": "liverpool vs porto",
           "rank": 16
         },
         {
@@ -86,35 +86,35 @@
           "rank": 17
         },
         {
-          "query": "aoc",
+          "query": "seahawks",
           "rank": 18
         },
         {
-          "query": "fc barcelona",
+          "query": "barcelona",
           "rank": 19
         },
         {
-          "query": "barca",
+          "query": "cowboys",
           "rank": 20
         },
         {
-          "query": "cowboys game",
+          "query": "arsenal",
           "rank": 21
         },
         {
-          "query": "dallas cowboys",
+          "query": "fc barcelona",
           "rank": 22
         },
         {
-          "query": "seahawks game",
+          "query": "social security payment schedule december 2026",
           "rank": 23
         },
         {
-          "query": "psychology of holiday ornament traditions",
+          "query": "spurs",
           "rank": 24
         },
         {
-          "query": "seattle seahawks",
+          "query": "mega millions",
           "rank": 25
         }
       ]
@@ -125,83 +125,99 @@
       "table": "top_terms",
       "terms": [
         {
-          "query": "barcelona - manchester city",
+          "query": "arsenal - real madrid",
+          "rank": 1
+        },
+        {
+          "query": "palmeiras - toluca",
           "rank": 2
         },
         {
-          "query": "celtics vs hawks",
-          "rank": 3
+          "query": "psv - atlético madrid",
+          "rank": 4
         },
         {
-          "query": "james taylor",
+          "query": "real madrid",
+          "rank": 5
+        },
+        {
+          "query": "fed rate decision",
+          "rank": 6
+        },
+        {
+          "query": "spaceballs 2",
           "rank": 7
         },
         {
-          "query": "alexandria ocasio-cortez",
+          "query": "noaa heavy snow forecast",
           "rank": 8
         },
         {
-          "query": "star wars mtg",
+          "query": "tyreek hill",
           "rank": 9
         },
         {
-          "query": "magnesium",
+          "query": "dortmund vs inter",
           "rank": 10
         },
         {
-          "query": "dark energy",
+          "query": "mitch mcconnell",
+          "rank": 11
+        },
+        {
+          "query": "hannah berner",
           "rank": 12
         },
         {
-          "query": "gta vi update version 1.0.3.1",
+          "query": "betis vs como",
           "rank": 13
         },
         {
-          "query": "tyrique stevenson",
+          "query": "dortmund - inter",
           "rank": 14
         },
         {
-          "query": "vevo",
+          "query": "andrew tate",
           "rank": 15
         },
         {
-          "query": "bob huggins",
+          "query": "liga de campeones de la uefa",
           "rank": 16
         },
         {
-          "query": "rob pardo",
+          "query": "nvidia 10q",
           "rank": 17
         },
         {
-          "query": "bruins vs panthers",
+          "query": "avgo stock",
           "rank": 18
         },
         {
-          "query": "prince harry king charles reconciliation trust",
+          "query": "d4vd",
           "rank": 19
         },
         {
-          "query": "nicky hilton",
+          "query": "champions league schedule",
           "rank": 20
         },
         {
-          "query": "weinland park elementary",
+          "query": "jim furyk",
           "rank": 21
         },
         {
-          "query": "dylan rourke",
+          "query": "gta 6 disturbing side quest",
           "rank": 22
         },
         {
-          "query": "discord checkpoint",
+          "query": "sonic 4 trailer",
           "rank": 23
         },
         {
-          "query": "rangers vs hurricanes",
+          "query": "film",
           "rank": 24
         },
         {
-          "query": "amy coney barrett",
+          "query": "rayo vallecano - athletic",
           "rank": 25
         }
       ]

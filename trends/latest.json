@@ -6,15 +6,15 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-10T22:36:08.423Z",
-  "runId": "48663996700",
+  "capturedAt": "2026-12-11T15:00:12.176Z",
+  "runId": "48808474593",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 157606886,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-10",
       "table": "top_rising_terms",
       "terms": [
         {
@@ -26,198 +26,174 @@
           "rank": 2
         },
         {
-          "query": "spoonerism",
+          "query": "peplum",
           "rank": 3
         },
         {
-          "query": "barcelona vs man city",
+          "query": "minifig",
           "rank": 4
         },
         {
-          "query": "spurs vs grizzlies",
+          "query": "palmeiras toluca",
           "rank": 5
         },
         {
-          "query": "frank miller",
+          "query": "alan jackson",
           "rank": 6
         },
         {
-          "query": "alan jackson",
+          "query": "netflix r-rated disney remake",
           "rank": 7
         },
         {
-          "query": "barcelona manchester city",
+          "query": "spurs vs grizzlies",
           "rank": 8
         },
         {
-          "query": "social security card replacement all states",
+          "query": "nasa probe solar system edge",
           "rank": 9
         },
         {
-          "query": "celtics vs hawks",
+          "query": "american airlines provo exit",
           "rank": 10
         },
         {
-          "query": "cowboys vs seahawks",
+          "query": "social security card replacement all states",
           "rank": 11
         },
         {
-          "query": "palmeiras toluca",
+          "query": "real madrid",
           "rank": 12
         },
         {
-          "query": "warriors vs pelicans",
+          "query": "jake dickert",
           "rank": 13
         },
         {
-          "query": "uefa champions league",
+          "query": "spurs",
           "rank": 14
         },
         {
-          "query": "champions league",
+          "query": "celtics vs hawks",
           "rank": 15
         },
         {
-          "query": "liverpool vs porto",
+          "query": "mega millions",
           "rank": 16
         },
         {
-          "query": "ucl",
+          "query": "government shutdown",
           "rank": 17
         },
         {
-          "query": "seahawks",
+          "query": "ticketmaster",
           "rank": 18
-        },
-        {
-          "query": "barcelona",
-          "rank": 19
-        },
-        {
-          "query": "cowboys",
-          "rank": 20
-        },
-        {
-          "query": "arsenal",
-          "rank": 21
-        },
-        {
-          "query": "fc barcelona",
-          "rank": 22
-        },
-        {
-          "query": "social security payment schedule december 2026",
-          "rank": 23
-        },
-        {
-          "query": "spurs",
-          "rank": 24
-        },
-        {
-          "query": "mega millions",
-          "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-09",
+      "sourceDate": "2026-12-10",
       "table": "top_terms",
       "terms": [
         {
-          "query": "arsenal - real madrid",
+          "query": "don mclean",
           "rank": 1
         },
         {
-          "query": "palmeiras - toluca",
+          "query": "gadi eisenkot",
           "rank": 2
         },
         {
-          "query": "psv - atlético madrid",
+          "query": "milan vs sunderland",
+          "rank": 3
+        },
+        {
+          "query": "jonbenet ramsey",
           "rank": 4
         },
         {
-          "query": "real madrid",
+          "query": "europa league",
           "rank": 5
         },
         {
-          "query": "fed rate decision",
+          "query": "dario amodei",
           "rank": 6
         },
         {
-          "query": "spaceballs 2",
+          "query": "sarah chihaya",
           "rank": 7
         },
         {
-          "query": "noaa heavy snow forecast",
+          "query": "taylor swift new hairstyle",
           "rank": 8
         },
         {
-          "query": "tyreek hill",
+          "query": "brighton vs monaco",
           "rank": 9
         },
         {
-          "query": "dortmund vs inter",
+          "query": "mark zuckerberg",
           "rank": 10
         },
         {
-          "query": "mitch mcconnell",
+          "query": "cve-2026-105519",
           "rank": 11
         },
         {
-          "query": "hannah berner",
+          "query": "apple iphone lawsuit claim deadline",
           "rank": 12
         },
         {
-          "query": "betis vs como",
+          "query": "real sociedad vs torreense",
           "rank": 13
         },
         {
-          "query": "dortmund - inter",
+          "query": "how to train your dragon 2 live action",
           "rank": 14
         },
         {
-          "query": "andrew tate",
+          "query": "2027 bah rates",
           "rank": 15
         },
         {
-          "query": "liga de campeones de la uefa",
+          "query": "jack dickert",
           "rank": 16
         },
         {
-          "query": "nvidia 10q",
+          "query": "knights of the old republic remake",
           "rank": 17
         },
         {
-          "query": "avgo stock",
+          "query": "jamey johnson cancels shows emergency",
           "rank": 18
         },
         {
-          "query": "d4vd",
+          "query": "black doves season 3 netflix",
           "rank": 19
         },
         {
-          "query": "champions league schedule",
+          "query": "umass amherst",
           "rank": 20
         },
         {
-          "query": "jim furyk",
+          "query": "video game awards 2026",
           "rank": 21
         },
         {
-          "query": "gta 6 disturbing side quest",
+          "query": "aaron rodgers car dealer dispute",
           "rank": 22
         },
         {
-          "query": "sonic 4 trailer",
+          "query": "leverkusen vs beşiktaş",
           "rank": 23
         },
         {
-          "query": "film",
+          "query": "little debbie limited edition treats",
           "rank": 24
         },
         {
-          "query": "rayo vallecano - athletic",
+          "query": "brooke williamson tribute bobby flay",
           "rank": 25
         }
       ]

@@ -6,194 +6,218 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-11T15:00:12.176Z",
-  "runId": "48808474593",
+  "capturedAt": "2026-12-12T09:30:19.103Z",
+  "runId": "48957998381",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 157606886,
+  "bytesProcessed": 169382738,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-10",
+      "sourceDate": "2026-12-11",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "arsenal real madrid",
+          "query": "punch the monkey",
           "rank": 1
         },
         {
-          "query": "arsenal vs real madrid",
+          "query": "don mclean",
           "rank": 2
         },
         {
-          "query": "peplum",
+          "query": "vikings vs patriots",
           "rank": 3
         },
         {
-          "query": "minifig",
+          "query": "cruz azul guadalajara",
           "rank": 4
         },
         {
-          "query": "palmeiras toluca",
+          "query": "zaire wade",
           "rank": 5
         },
         {
-          "query": "alan jackson",
+          "query": "peplum",
           "rank": 6
         },
         {
-          "query": "netflix r-rated disney remake",
+          "query": "no ssi check january 2027",
           "rank": 7
         },
         {
-          "query": "spurs vs grizzlies",
+          "query": "cruz azul vs guadalajara",
           "rank": 8
         },
         {
-          "query": "nasa probe solar system edge",
+          "query": "minifig",
           "rank": 9
         },
         {
-          "query": "american airlines provo exit",
+          "query": "did punch the monkey die",
           "rank": 10
         },
         {
-          "query": "social security card replacement all states",
+          "query": "jazz vs lakers",
           "rank": 11
         },
         {
-          "query": "real madrid",
+          "query": "knicks vs hornets",
           "rank": 12
         },
         {
-          "query": "jake dickert",
+          "query": "nuggets vs warriors",
           "rank": 13
         },
         {
-          "query": "spurs",
+          "query": "kelsey grammer",
           "rank": 14
         },
         {
-          "query": "celtics vs hawks",
+          "query": "pistons vs 76ers",
           "rank": 15
         },
         {
-          "query": "mega millions",
+          "query": "cavaliers vs heat",
           "rank": 16
         },
         {
-          "query": "government shutdown",
+          "query": "game awards",
           "rank": 17
         },
         {
-          "query": "ticketmaster",
+          "query": "vikings",
           "rank": 18
+        },
+        {
+          "query": "chivas vs cruz azul",
+          "rank": 19
+        },
+        {
+          "query": "patriots",
+          "rank": 20
+        },
+        {
+          "query": "netanyahu",
+          "rank": 21
+        },
+        {
+          "query": "timberwolves vs kings",
+          "rank": 22
+        },
+        {
+          "query": "game awards 2026",
+          "rank": 23
+        },
+        {
+          "query": "cruz azul vs chivas",
+          "rank": 24
+        },
+        {
+          "query": "vikings game",
+          "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-10",
+      "sourceDate": "2026-12-11",
       "table": "top_terms",
       "terms": [
         {
-          "query": "don mclean",
-          "rank": 1
-        },
-        {
-          "query": "gadi eisenkot",
+          "query": "milwaukee",
           "rank": 2
         },
         {
-          "query": "milan vs sunderland",
+          "query": "what time is the tyson fury fight",
           "rank": 3
         },
         {
-          "query": "jonbenet ramsey",
+          "query": "steam free games december 11",
           "rank": 4
         },
         {
-          "query": "europa league",
+          "query": "charlie weis jr",
           "rank": 5
         },
         {
-          "query": "dario amodei",
+          "query": "tracker",
           "rank": 6
         },
         {
-          "query": "sarah chihaya",
+          "query": "dan meuser",
           "rank": 7
         },
         {
-          "query": "taylor swift new hairstyle",
+          "query": "gotye",
           "rank": 8
         },
         {
-          "query": "brighton vs monaco",
+          "query": "gpt 6.3 astra",
           "rank": 9
         },
         {
-          "query": "mark zuckerberg",
+          "query": "find my app police raid",
           "rank": 10
         },
         {
-          "query": "cve-2026-105519",
+          "query": "matt patricia",
           "rank": 11
         },
         {
-          "query": "apple iphone lawsuit claim deadline",
+          "query": "elche c. f. - sevilla",
           "rank": 12
         },
         {
-          "query": "real sociedad vs torreense",
+          "query": "principal financial outage 401k",
           "rank": 13
         },
         {
-          "query": "how to train your dragon 2 live action",
+          "query": "worst movies of 2026",
           "rank": 14
         },
         {
-          "query": "2027 bah rates",
+          "query": "balantidiasis",
           "rank": 15
         },
         {
-          "query": "jack dickert",
+          "query": "is wemby playing tonight",
           "rank": 16
         },
         {
-          "query": "knights of the old republic remake",
+          "query": "elche vs sevilla",
           "rank": 17
         },
         {
-          "query": "jamey johnson cancels shows emergency",
+          "query": "cincinnati reds",
           "rank": 18
         },
         {
-          "query": "black doves season 3 netflix",
+          "query": "pete hegseth mark kelly dispute",
           "rank": 19
         },
         {
-          "query": "umass amherst",
+          "query": "james lankford",
           "rank": 20
         },
         {
-          "query": "video game awards 2026",
+          "query": "spurs vs celtics",
           "rank": 21
         },
         {
-          "query": "aaron rodgers car dealer dispute",
+          "query": "bad day 2026",
           "rank": 22
         },
         {
-          "query": "leverkusen vs beşiktaş",
+          "query": "naval blockade",
           "rank": 23
         },
         {
-          "query": "little debbie limited edition treats",
+          "query": "bolton vs wrexham",
           "rank": 24
         },
         {
-          "query": "brooke williamson tribute bobby flay",
+          "query": "snow storm weather forecast",
           "rank": 25
         }
       ]

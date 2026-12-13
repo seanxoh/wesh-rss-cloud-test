@@ -6,15 +6,15 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-12T09:30:19.103Z",
-  "runId": "48957998381",
+  "capturedAt": "2026-12-13T04:21:59.961Z",
+  "runId": "49066222786",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 169382738,
+  "bytesProcessed": 164569896,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-11",
+      "sourceDate": "2026-12-12",
       "table": "top_rising_terms",
       "terms": [
         {
@@ -22,202 +22,190 @@
           "rank": 1
         },
         {
-          "query": "don mclean",
+          "query": "málaga barcelona",
           "rank": 2
         },
         {
-          "query": "vikings vs patriots",
+          "query": "málaga vs barcelona",
           "rank": 3
         },
         {
-          "query": "cruz azul guadalajara",
+          "query": "spurs vs celtics",
           "rank": 4
         },
         {
-          "query": "zaire wade",
+          "query": "cruz azul guadalajara",
           "rank": 5
         },
         {
-          "query": "peplum",
+          "query": "vikings vs patriots",
           "rank": 6
         },
         {
-          "query": "no ssi check january 2027",
+          "query": "man city vs chelsea",
           "rank": 7
         },
         {
-          "query": "cruz azul vs guadalajara",
+          "query": "milwaukee mosque shooting",
           "rank": 8
         },
         {
-          "query": "minifig",
+          "query": "steam free games december 11",
           "rank": 9
         },
         {
-          "query": "did punch the monkey die",
+          "query": "cruz azul vs guadalajara",
           "rank": 10
         },
         {
-          "query": "jazz vs lakers",
+          "query": "army navy game",
           "rank": 11
         },
         {
-          "query": "knicks vs hornets",
+          "query": "fury vs joshua",
           "rank": 12
         },
         {
-          "query": "nuggets vs warriors",
+          "query": "jazz vs lakers",
           "rank": 13
         },
         {
-          "query": "kelsey grammer",
+          "query": "anthony joshua",
           "rank": 14
         },
         {
-          "query": "pistons vs 76ers",
+          "query": "holiday gift sets",
           "rank": 15
         },
         {
-          "query": "cavaliers vs heat",
+          "query": "tyson fury",
           "rank": 16
         },
         {
-          "query": "game awards",
+          "query": "army vs navy",
           "rank": 17
         },
         {
-          "query": "vikings",
+          "query": "ufc tonight",
           "rank": 18
         },
         {
-          "query": "chivas vs cruz azul",
+          "query": "zaire wade",
           "rank": 19
         },
         {
-          "query": "patriots",
+          "query": "college football today",
           "rank": 20
         },
         {
-          "query": "netanyahu",
+          "query": "tyson fury vs anthony joshua",
           "rank": 21
         },
         {
-          "query": "timberwolves vs kings",
+          "query": "anthony joshua vs tyson fury",
           "rank": 22
         },
         {
-          "query": "game awards 2026",
+          "query": "cheers actor tim cunningham passes",
           "rank": 23
         },
         {
-          "query": "cruz azul vs chivas",
+          "query": "timberwolves vs kings",
           "rank": 24
         },
         {
-          "query": "vikings game",
+          "query": "vikings",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-11",
+      "sourceDate": "2026-12-12",
       "table": "top_terms",
       "terms": [
         {
-          "query": "milwaukee",
-          "rank": 2
-        },
-        {
-          "query": "what time is the tyson fury fight",
-          "rank": 3
-        },
-        {
-          "query": "steam free games december 11",
-          "rank": 4
-        },
-        {
-          "query": "charlie weis jr",
+          "query": "bucks vs grizzlies",
           "rank": 5
         },
         {
-          "query": "tracker",
+          "query": "al leong",
           "rank": 6
         },
         {
-          "query": "dan meuser",
+          "query": "real betis - racing de santander",
           "rank": 7
         },
         {
-          "query": "gotye",
+          "query": "gta 6 losing metacritic record",
           "rank": 8
         },
         {
-          "query": "gpt 6.3 astra",
+          "query": "brian kelly",
           "rank": 9
         },
         {
-          "query": "find my app police raid",
+          "query": "penn state vs illinois",
           "rank": 10
         },
         {
-          "query": "matt patricia",
+          "query": "penguins vs lightning",
           "rank": 11
         },
         {
-          "query": "elche c. f. - sevilla",
+          "query": "psg vs paris fc",
           "rank": 12
         },
         {
-          "query": "principal financial outage 401k",
+          "query": "jets vs wild",
           "rank": 13
         },
         {
-          "query": "worst movies of 2026",
+          "query": "prairie view vs sc state",
           "rank": 14
         },
         {
-          "query": "balantidiasis",
+          "query": "como vs bologna",
           "rank": 15
         },
         {
-          "query": "is wemby playing tonight",
+          "query": "devils vs bruins",
           "rank": 16
         },
         {
-          "query": "elche vs sevilla",
+          "query": "louisville vs kentucky",
           "rank": 17
         },
         {
-          "query": "cincinnati reds",
+          "query": "málaga cf vs fc barcelona standings",
           "rank": 18
         },
         {
-          "query": "pete hegseth mark kelly dispute",
+          "query": "ufc fights tonight",
           "rank": 19
         },
         {
-          "query": "james lankford",
+          "query": "serbia blast",
           "rank": 20
         },
         {
-          "query": "spurs vs celtics",
+          "query": "tennessee vs uconn",
           "rank": 21
         },
         {
-          "query": "bad day 2026",
+          "query": "ohio state vs notre dame",
           "rank": 22
         },
         {
-          "query": "naval blockade",
+          "query": "ucf vs indiana",
           "rank": 23
         },
         {
-          "query": "bolton vs wrexham",
+          "query": "unc vs georgetown",
           "rank": 24
         },
         {
-          "query": "snow storm weather forecast",
+          "query": "tennessee tech vs arizona",
           "rank": 25
         }
       ]

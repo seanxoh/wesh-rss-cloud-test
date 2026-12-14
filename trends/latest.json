@@ -6,206 +6,178 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-13T21:28:57.686Z",
-  "runId": "49166273192",
+  "capturedAt": "2026-12-14T13:58:43.141Z",
+  "runId": "49303135480",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 132979239,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-12",
+      "sourceDate": "2026-12-13",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "punch the monkey",
+          "query": "cheers actor tim cunningham passes",
           "rank": 1
         },
         {
-          "query": "málaga barcelona",
+          "query": "lee majors",
           "rank": 2
         },
         {
-          "query": "málaga vs barcelona",
+          "query": "real madrid osasuna",
           "rank": 3
         },
         {
-          "query": "spurs vs celtics",
+          "query": "bears vs dolphins",
           "rank": 4
         },
         {
-          "query": "cruz azul guadalajara",
+          "query": "málaga barcelona",
           "rank": 5
         },
         {
-          "query": "vikings vs patriots",
+          "query": "chiefs vs bengals",
           "rank": 6
         },
         {
-          "query": "man city vs chelsea",
+          "query": "broncos vs jets",
           "rank": 7
         },
         {
-          "query": "milwaukee mosque shooting",
+          "query": "colts vs eagles",
           "rank": 8
         },
         {
-          "query": "steam free games december 11",
+          "query": "real madrid vs osasuna",
           "rank": 9
         },
         {
-          "query": "cruz azul vs guadalajara",
+          "query": "falcons vs browns",
           "rank": 10
         },
         {
-          "query": "army navy game",
+          "query": "buccaneers vs ravens",
           "rank": 11
         },
         {
-          "query": "fury vs joshua",
+          "query": "titans vs lions",
           "rank": 12
         },
         {
-          "query": "jazz vs lakers",
+          "query": "málaga vs barcelona",
           "rank": 13
         },
         {
-          "query": "anthony joshua",
+          "query": "texans vs commanders",
           "rank": 14
         },
         {
-          "query": "holiday gift sets",
+          "query": "ufc tonight",
           "rank": 15
         },
         {
-          "query": "tyson fury",
+          "query": "saints vs panthers",
           "rank": 16
         },
         {
-          "query": "army vs navy",
+          "query": "rams vs 49ers",
           "rank": 17
         },
         {
-          "query": "ufc tonight",
+          "query": "knicks vs heat",
           "rank": 18
         },
         {
-          "query": "zaire wade",
+          "query": "flood watch",
           "rank": 19
         },
         {
-          "query": "college football today",
+          "query": "warriors vs cavaliers",
           "rank": 20
         },
         {
-          "query": "tyson fury vs anthony joshua",
+          "query": "chargers vs raiders",
           "rank": 21
         },
         {
-          "query": "anthony joshua vs tyson fury",
+          "query": "giants vs seahawks",
           "rank": 22
         },
         {
-          "query": "cheers actor tim cunningham passes",
+          "query": "navy vs army",
           "rank": 23
         },
         {
-          "query": "timberwolves vs kings",
+          "query": "army navy game",
           "rank": 24
         },
         {
-          "query": "vikings",
+          "query": "jake lang",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-12",
+      "sourceDate": "2026-12-13",
       "table": "top_terms",
       "terms": [
         {
-          "query": "bucks vs grizzlies",
-          "rank": 5
-        },
-        {
-          "query": "al leong",
-          "rank": 6
-        },
-        {
-          "query": "real betis - racing de santander",
-          "rank": 7
-        },
-        {
-          "query": "gta 6 losing metacritic record",
+          "query": "real madrid - osasuna",
           "rank": 8
         },
         {
-          "query": "brian kelly",
-          "rank": 9
-        },
-        {
-          "query": "penn state vs illinois",
-          "rank": 10
-        },
-        {
-          "query": "penguins vs lightning",
-          "rank": 11
-        },
-        {
-          "query": "psg vs paris fc",
+          "query": "bears",
           "rank": 12
         },
         {
-          "query": "jets vs wild",
-          "rank": 13
-        },
-        {
-          "query": "prairie view vs sc state",
+          "query": "bengals",
           "rank": 14
         },
         {
-          "query": "como vs bologna",
+          "query": "celtics vs nets",
           "rank": 15
         },
         {
-          "query": "devils vs bruins",
+          "query": "deen castronovo",
           "rank": 16
         },
         {
-          "query": "louisville vs kentucky",
+          "query": "usa vs jamaica",
           "rank": 17
         },
         {
-          "query": "málaga cf vs fc barcelona standings",
+          "query": "ravens",
           "rank": 18
         },
         {
-          "query": "ufc fights tonight",
+          "query": "palace vs man utd",
           "rank": 19
         },
         {
-          "query": "serbia blast",
+          "query": "raptors vs thunder",
           "rank": 20
         },
         {
-          "query": "tennessee vs uconn",
+          "query": "lions",
           "rank": 21
         },
         {
-          "query": "ohio state vs notre dame",
+          "query": "raheim sanders",
           "rank": 22
         },
         {
-          "query": "ucf vs indiana",
+          "query": "kansas city chiefs vs bengals",
           "rank": 23
         },
         {
-          "query": "unc vs georgetown",
+          "query": "christine barone",
           "rank": 24
         },
         {
-          "query": "tennessee tech vs arizona",
+          "query": "nebraska volleyball",
           "rank": 25
         }
       ]

@@ -6,19 +6,19 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-14T13:58:43.141Z",
-  "runId": "49303135480",
+  "capturedAt": "2026-12-15T13:53:29.334Z",
+  "runId": "49556024552",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 132979239,
+  "bytesProcessed": 171822220,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-13",
+      "sourceDate": "2026-12-14",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "cheers actor tim cunningham passes",
+          "query": "bills vs packers",
           "rank": 1
         },
         {
@@ -30,154 +30,198 @@
           "rank": 3
         },
         {
-          "query": "bears vs dolphins",
+          "query": "rams vs 49ers",
           "rank": 4
         },
         {
-          "query": "málaga barcelona",
+          "query": "candide",
           "rank": 5
         },
         {
-          "query": "chiefs vs bengals",
+          "query": "bears vs dolphins",
           "rank": 6
         },
         {
-          "query": "broncos vs jets",
+          "query": "chiefs vs bengals",
           "rank": 7
         },
         {
-          "query": "colts vs eagles",
+          "query": "broncos vs jets",
           "rank": 8
         },
         {
-          "query": "real madrid vs osasuna",
+          "query": "giants vs seahawks",
           "rank": 9
         },
         {
-          "query": "falcons vs browns",
+          "query": "real madrid vs osasuna",
           "rank": 10
         },
         {
-          "query": "buccaneers vs ravens",
+          "query": "chargers vs raiders",
           "rank": 11
         },
         {
-          "query": "titans vs lions",
+          "query": "colts vs eagles",
           "rank": 12
         },
         {
-          "query": "málaga vs barcelona",
+          "query": "clippers vs spurs",
           "rank": 13
         },
         {
-          "query": "texans vs commanders",
+          "query": "palo santo",
           "rank": 14
         },
         {
-          "query": "ufc tonight",
+          "query": "buccaneers vs ravens",
           "rank": 15
         },
         {
-          "query": "saints vs panthers",
+          "query": "texans vs commanders",
           "rank": 16
         },
         {
-          "query": "rams vs 49ers",
+          "query": "titans vs lions",
           "rank": 17
         },
         {
-          "query": "knicks vs heat",
+          "query": "falcons vs browns",
           "rank": 18
         },
         {
-          "query": "flood watch",
+          "query": "parer",
           "rank": 19
         },
         {
-          "query": "warriors vs cavaliers",
+          "query": "flood watch",
           "rank": 20
         },
         {
-          "query": "chargers vs raiders",
+          "query": "candide meaning",
           "rank": 21
         },
         {
-          "query": "giants vs seahawks",
+          "query": "saints vs panthers",
           "rank": 22
         },
         {
-          "query": "navy vs army",
+          "query": "palo santo meaning",
           "rank": 23
         },
         {
-          "query": "army navy game",
+          "query": "usa vs jamaica",
           "rank": 24
         },
         {
-          "query": "jake lang",
+          "query": "packers",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-13",
+      "sourceDate": "2026-12-14",
       "table": "top_terms",
       "terms": [
         {
-          "query": "real madrid - osasuna",
+          "query": "hull vs spurs",
+          "rank": 1
+        },
+        {
+          "query": "hunger games prequel dropped theaters",
+          "rank": 2
+        },
+        {
+          "query": "the hunt for gollum",
+          "rank": 3
+        },
+        {
+          "query": "chase chrisley",
+          "rank": 4
+        },
+        {
+          "query": "nissan skyline",
+          "rank": 5
+        },
+        {
+          "query": "juventus vs monza",
+          "rank": 6
+        },
+        {
+          "query": "sabres vs senators",
+          "rank": 7
+        },
+        {
+          "query": "rcd espanyol - celta de vigo",
           "rank": 8
         },
         {
-          "query": "bears",
+          "query": "orcl stock",
+          "rank": 9
+        },
+        {
+          "query": "naizaya gaddist",
+          "rank": 10
+        },
+        {
+          "query": "christian barmore",
+          "rank": 11
+        },
+        {
+          "query": "burger king snoopy beanies",
           "rank": 12
         },
         {
-          "query": "bengals",
+          "query": "mtg commander banned cards",
+          "rank": 13
+        },
+        {
+          "query": "stephanie white",
           "rank": 14
         },
         {
-          "query": "celtics vs nets",
+          "query": "espanyol vs celta",
           "rank": 15
         },
         {
-          "query": "deen castronovo",
+          "query": "warren buffett will",
           "rank": 16
         },
         {
-          "query": "usa vs jamaica",
+          "query": "benfica vs braga",
           "rank": 17
         },
         {
-          "query": "ravens",
+          "query": "port zante",
           "rank": 18
         },
         {
-          "query": "palace vs man utd",
+          "query": "sandy hook",
           "rank": 19
         },
         {
-          "query": "raptors vs thunder",
+          "query": "hull city",
           "rank": 20
         },
         {
-          "query": "lions",
+          "query": "skydive",
           "rank": 21
         },
         {
-          "query": "raheim sanders",
+          "query": "james comey",
           "rank": 22
         },
         {
-          "query": "kansas city chiefs vs bengals",
+          "query": "dog helps find 86 year old",
           "rank": 23
         },
         {
-          "query": "christine barone",
+          "query": "healthcare marketplace",
           "rank": 24
         },
         {
-          "query": "nebraska volleyball",
+          "query": "benfica - braga",
           "rank": 25
         }
       ]

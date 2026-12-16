@@ -6,222 +6,210 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-15T13:53:29.334Z",
-  "runId": "49556024552",
+  "capturedAt": "2026-12-16T08:30:53.446Z",
+  "runId": "49753967688",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 171822220,
+  "bytesProcessed": 164503774,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-14",
+      "sourceDate": "2026-12-15",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "bills vs packers",
+          "query": "steelers vs jaguars",
           "rank": 1
         },
         {
-          "query": "lee majors",
+          "query": "real zaragoza barcelona",
           "rank": 2
         },
         {
-          "query": "real madrid osasuna",
+          "query": "candide",
           "rank": 3
         },
         {
-          "query": "rams vs 49ers",
+          "query": "palo santo",
           "rank": 4
         },
         {
-          "query": "candide",
+          "query": "bills vs packers",
           "rank": 5
         },
         {
-          "query": "bears vs dolphins",
+          "query": "real zaragoza vs barcelona",
           "rank": 6
         },
         {
-          "query": "chiefs vs bengals",
+          "query": "candide meaning",
           "rank": 7
         },
         {
-          "query": "broncos vs jets",
+          "query": "guadalajara cruz azul",
           "rank": 8
         },
         {
-          "query": "giants vs seahawks",
+          "query": "palo santo meaning",
           "rank": 9
         },
         {
-          "query": "real madrid vs osasuna",
+          "query": "afire",
           "rank": 10
         },
         {
-          "query": "chargers vs raiders",
+          "query": "school closings",
           "rank": 11
         },
         {
-          "query": "colts vs eagles",
+          "query": "monday night football",
           "rank": 12
         },
         {
-          "query": "clippers vs spurs",
+          "query": "guadalajara vs cruz azul",
           "rank": 13
         },
         {
-          "query": "palo santo",
+          "query": "knicks vs rockets",
           "rank": 14
         },
         {
-          "query": "buccaneers vs ravens",
+          "query": "man city vs bradford city",
           "rank": 15
         },
         {
-          "query": "texans vs commanders",
+          "query": "blooket join",
           "rank": 16
         },
         {
-          "query": "titans vs lions",
+          "query": "jaguars",
           "rank": 17
         },
         {
-          "query": "falcons vs browns",
+          "query": "warriors vs grizzlies",
           "rank": 18
         },
         {
-          "query": "parer",
+          "query": "myrrh",
           "rank": 19
         },
         {
-          "query": "flood watch",
+          "query": "bucky irving",
           "rank": 20
         },
         {
-          "query": "candide meaning",
+          "query": "blooket",
           "rank": 21
         },
         {
-          "query": "saints vs panthers",
+          "query": "gimkit",
           "rank": 22
         },
         {
-          "query": "palo santo meaning",
+          "query": "irs adoption tax credit refunds",
           "rank": 23
         },
         {
-          "query": "usa vs jamaica",
+          "query": "kahoot",
           "rank": 24
         },
         {
-          "query": "packers",
+          "query": "gimkit join",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-14",
+      "sourceDate": "2026-12-15",
       "table": "top_terms",
       "terms": [
         {
-          "query": "hull vs spurs",
-          "rank": 1
-        },
-        {
-          "query": "hunger games prequel dropped theaters",
-          "rank": 2
-        },
-        {
-          "query": "the hunt for gollum",
+          "query": "real zaragoza - barcelona",
           "rank": 3
         },
         {
-          "query": "chase chrisley",
-          "rank": 4
-        },
-        {
-          "query": "nissan skyline",
+          "query": "bread recall aluminum contamination",
           "rank": 5
         },
         {
-          "query": "juventus vs monza",
+          "query": "alex pretti",
           "rank": 6
         },
         {
-          "query": "sabres vs senators",
+          "query": "kevin o'leary housing market advice",
           "rank": 7
         },
         {
-          "query": "rcd espanyol - celta de vigo",
+          "query": "superdrag",
           "rank": 8
         },
         {
-          "query": "orcl stock",
+          "query": "crime",
           "rank": 9
         },
         {
-          "query": "naizaya gaddist",
+          "query": "cameo",
           "rank": 10
         },
         {
-          "query": "christian barmore",
+          "query": "thomas castellanos",
           "rank": 11
         },
         {
-          "query": "burger king snoopy beanies",
+          "query": "bill gothard",
           "rank": 12
         },
         {
-          "query": "mtg commander banned cards",
+          "query": "denzel washington new netflix thriller",
           "rank": 13
         },
         {
-          "query": "stephanie white",
+          "query": "christopher laneve",
           "rank": 14
         },
         {
-          "query": "espanyol vs celta",
+          "query": "antequera - villarreal",
           "rank": 15
         },
         {
-          "query": "warren buffett will",
+          "query": "avengers doomsday mixed opinions",
           "rank": 16
         },
         {
-          "query": "benfica vs braga",
+          "query": "austin jewell indiana",
           "rank": 17
         },
         {
-          "query": "port zante",
+          "query": "oba femi",
           "rank": 18
         },
         {
-          "query": "sandy hook",
+          "query": "knicks hornets karl-anthony towns trade",
           "rank": 19
         },
         {
-          "query": "hull city",
+          "query": "rockstar comments gta 6 dlc",
           "rank": 20
         },
         {
-          "query": "skydive",
+          "query": "seth trimble",
           "rank": 21
         },
         {
-          "query": "james comey",
+          "query": "zamora - real betis",
           "rank": 22
         },
         {
-          "query": "dog helps find 86 year old",
+          "query": "azure",
           "rank": 23
         },
         {
-          "query": "healthcare marketplace",
+          "query": "cartagena - sevilla",
           "rank": 24
         },
         {
-          "query": "benfica - braga",
+          "query": "tommy castellanos",
           "rank": 25
         }
       ]

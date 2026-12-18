@@ -6,95 +6,95 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-17T22:01:29.238Z",
-  "runId": "50168077983",
+  "capturedAt": "2026-12-18T05:17:34.072Z",
+  "runId": "50231072890",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 173564258,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-16",
+      "sourceDate": "2026-12-17",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "bucky irving",
+          "query": "tapirs",
           "rank": 1
         },
         {
-          "query": "real zaragoza barcelona",
+          "query": "real ávila real madrid",
           "rank": 2
         },
         {
-          "query": "irs adoption tax credit refunds",
+          "query": "spurs vs cavaliers",
           "rank": 3
         },
         {
-          "query": "spurs vs cavaliers",
+          "query": "eamonn holmes",
           "rank": 4
         },
         {
-          "query": "tapirs",
+          "query": "lakers vs timberwolves",
           "rank": 5
         },
         {
-          "query": "real zaragoza vs barcelona",
+          "query": "real ávila vs real madrid",
           "rank": 6
         },
         {
-          "query": "fda walmart canned food recall",
+          "query": "tapirs meaning",
           "rank": 7
         },
         {
-          "query": "eamonn holmes",
+          "query": "warriors vs pacers",
           "rank": 8
         },
         {
-          "query": "kevin o'leary housing market advice",
+          "query": "spurs vs raptors",
           "rank": 9
         },
         {
-          "query": "steelers vs jaguars",
+          "query": "knicks vs pelicans",
           "rank": 10
         },
         {
-          "query": "nathan leftenant",
+          "query": "frye meaning",
           "rank": 11
         },
         {
-          "query": "doomsday reviews",
+          "query": "frye",
           "rank": 12
         },
         {
-          "query": "nuggets vs trail blazers",
+          "query": "bucky irving",
           "rank": 13
         },
         {
-          "query": "esquire",
+          "query": "fda walmart canned food recall",
           "rank": 14
         },
         {
-          "query": "warriors vs grizzlies",
+          "query": "doomsday rotten tomatoes",
           "rank": 15
         },
         {
-          "query": "avengers doomsday rotten tomatoes",
+          "query": "syrup city park",
           "rank": 16
         },
         {
-          "query": "psg vs mamelodi sundowns",
+          "query": "irs adoption tax credit refunds",
           "rank": 17
         },
         {
-          "query": "rotten tomatoes",
+          "query": "real madrid",
           "rank": 18
         },
         {
-          "query": "jaguars",
+          "query": "nathan leftenant",
           "rank": 19
         },
         {
-          "query": "al-fayha vs al-nassr",
+          "query": "rotten tomatoes",
           "rank": 20
         },
         {
@@ -102,122 +102,122 @@
           "rank": 21
         },
         {
-          "query": "trevor lawrence",
+          "query": "doomsday reviews",
           "rank": 22
         },
         {
-          "query": "avengers doomsday",
+          "query": "doomsday",
           "rank": 23
         },
         {
-          "query": "school closings",
+          "query": "lakers",
           "rank": 24
         },
         {
-          "query": "steelers",
+          "query": "avengers doomsday",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-16",
+      "sourceDate": "2026-12-17",
       "table": "top_terms",
       "terms": [
         {
-          "query": "liverpool vs bournemouth",
-          "rank": 1
+          "query": "tommy tuberville",
+          "rank": 2
         },
         {
-          "query": "arosa vs atlético",
+          "query": "michael durrell",
           "rank": 3
         },
         {
-          "query": "bayern de múnich - barcelona",
+          "query": "fraudulent security clearances scheme charges",
           "rank": 4
         },
         {
-          "query": "palace vs sunderland",
+          "query": "real ávila contra real madrid",
           "rank": 5
         },
         {
-          "query": "cbs",
+          "query": "mu stock",
           "rank": 6
         },
         {
-          "query": "lindsey vonn net worth",
+          "query": "fleetwood vs everton",
           "rank": 7
         },
         {
-          "query": "napoli vs fiorentina",
+          "query": "panathinaikos vs brighton",
           "rank": 8
         },
         {
-          "query": "anthrax",
+          "query": "tax",
           "rank": 9
         },
         {
-          "query": "recidivism",
+          "query": "ajax - getafe",
           "rank": 10
         },
         {
-          "query": "samantha holloway",
+          "query": "anthropic cofounder 2027 predictions",
           "rank": 11
         },
         {
-          "query": "kaia gerber",
+          "query": "andy ogles",
           "rank": 12
         },
         {
-          "query": "napoli - fiorentina",
+          "query": "estados unidos",
           "rank": 13
         },
         {
-          "query": "aidan kearney turtleboy",
+          "query": "crvena zvezda vs trabzonspor",
           "rank": 14
         },
         {
-          "query": "sant andreu - valencia c. f.",
+          "query": "tammy bruce",
           "rank": 15
         },
         {
-          "query": "why did bucky irving retire",
+          "query": "tossi hair care",
           "rank": 16
         },
         {
-          "query": "kim jong un",
+          "query": "how many post credit scenes in doomsday",
           "rank": 17
         },
         {
-          "query": "apple tv owen wilson show",
+          "query": "noah wyle responds to criticism",
           "rank": 18
         },
         {
-          "query": "pamela smart",
+          "query": "house of lords",
           "rank": 19
         },
         {
-          "query": "lyondellbasell",
+          "query": "benfica vs tondela",
           "rank": 20
         },
         {
-          "query": "cody campbell",
+          "query": "lutnick testimony",
           "rank": 21
         },
         {
-          "query": "pj fleck minnesota contract buyout",
+          "query": "enrique iglesias",
           "rank": 22
         },
         {
-          "query": "rayo majadahonda - osasuna",
+          "query": "kawhi leonard",
           "rank": 23
         },
         {
-          "query": "doordash",
+          "query": "ryan seacrest wheel of fortune",
           "rank": 24
         },
         {
-          "query": "white christmas snow forecast map",
+          "query": "nike stock",
           "rank": 25
         }
       ]

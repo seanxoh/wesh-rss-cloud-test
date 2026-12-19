@@ -6,218 +6,218 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-18T21:56:45.264Z",
-  "runId": "50396654334",
+  "capturedAt": "2026-12-19T05:06:58.466Z",
+  "runId": "50446958874",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 169327718,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-17",
+      "sourceDate": "2026-12-18",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "tapirs",
+          "query": "chargers vs 49ers",
           "rank": 1
         },
         {
-          "query": "real ávila real madrid",
+          "query": "49ers vs chargers",
           "rank": 2
         },
         {
-          "query": "spurs vs cavaliers",
+          "query": "cincinnati vs alabama",
           "rank": 3
         },
         {
-          "query": "eamonn holmes",
+          "query": "real ávila vs real madrid",
           "rank": 4
         },
         {
-          "query": "lakers vs timberwolves",
+          "query": "mavericks vs 76ers",
           "rank": 5
         },
         {
-          "query": "real ávila vs real madrid",
+          "query": "lakers vs timberwolves",
           "rank": 6
         },
         {
-          "query": "tapirs meaning",
+          "query": "chargers",
           "rank": 7
         },
         {
-          "query": "warriors vs pacers",
+          "query": "anthropic cofounder 2027 predictions",
           "rank": 8
         },
         {
-          "query": "spurs vs raptors",
+          "query": "michael durrell",
           "rank": 9
         },
         {
-          "query": "knicks vs pelicans",
+          "query": "donnie wahlberg",
           "rank": 10
         },
         {
-          "query": "frye meaning",
+          "query": "49ers",
           "rank": 11
         },
         {
-          "query": "frye",
+          "query": "thursday night football",
           "rank": 12
         },
         {
-          "query": "bucky irving",
+          "query": "49ers game",
           "rank": 13
         },
         {
-          "query": "fda walmart canned food recall",
+          "query": "nfl standings 49ers",
           "rank": 14
         },
         {
-          "query": "doomsday rotten tomatoes",
+          "query": "real madrid",
           "rank": 15
         },
         {
-          "query": "syrup city park",
+          "query": "san francisco 49ers",
           "rank": 16
         },
         {
-          "query": "irs adoption tax credit refunds",
+          "query": "alabama football",
           "rank": 17
         },
         {
-          "query": "real madrid",
+          "query": "warriors vs pacers",
           "rank": 18
         },
         {
-          "query": "nathan leftenant",
+          "query": "doomsday",
           "rank": 19
         },
         {
-          "query": "rotten tomatoes",
+          "query": "lakers",
           "rank": 20
         },
         {
-          "query": "olivia kim quinn",
+          "query": "mu stock",
           "rank": 21
         },
         {
-          "query": "doomsday reviews",
+          "query": "college football",
           "rank": 22
         },
         {
-          "query": "doomsday",
+          "query": "76ers",
           "rank": 23
         },
         {
-          "query": "lakers",
+          "query": "dune 3",
           "rank": 24
         },
         {
-          "query": "avengers doomsday",
+          "query": "cinemark",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-17",
+      "sourceDate": "2026-12-18",
       "table": "top_terms",
       "terms": [
         {
-          "query": "tommy tuberville",
+          "query": "luigi mangione",
           "rank": 2
         },
         {
-          "query": "michael durrell",
+          "query": "bayern vs werder",
           "rank": 3
         },
         {
-          "query": "fraudulent security clearances scheme charges",
+          "query": "roberto martinez",
           "rank": 4
         },
         {
-          "query": "real ávila contra real madrid",
+          "query": "lecce vs inter",
           "rank": 5
         },
         {
-          "query": "mu stock",
+          "query": "rory mcilroy",
           "rank": 6
         },
         {
-          "query": "fleetwood vs everton",
+          "query": "bayern - werder bremen",
           "rank": 7
         },
         {
-          "query": "panathinaikos vs brighton",
+          "query": "blackhawks vs senators",
           "rank": 8
         },
         {
-          "query": "tax",
+          "query": "delphi murders",
           "rank": 9
         },
         {
-          "query": "ajax - getafe",
+          "query": "japan earthquakes",
           "rank": 10
         },
         {
-          "query": "anthropic cofounder 2027 predictions",
+          "query": "nick cannon",
           "rank": 11
         },
         {
-          "query": "andy ogles",
+          "query": "kith lord of the rings",
           "rank": 12
         },
         {
-          "query": "estados unidos",
+          "query": "madison brooks",
           "rank": 13
         },
         {
-          "query": "crvena zvezda vs trabzonspor",
+          "query": "indiana vs byu",
           "rank": 14
         },
         {
-          "query": "tammy bruce",
+          "query": "lecce - inter",
           "rank": 15
         },
         {
-          "query": "tossi hair care",
+          "query": "marlo thomas moves after phil donahue",
           "rank": 16
         },
         {
-          "query": "how many post credit scenes in doomsday",
+          "query": "bayern munich vs sv werder bremen standings",
           "rank": 17
         },
         {
-          "query": "noah wyle responds to criticism",
+          "query": "gypsy rose",
           "rank": 18
         },
         {
-          "query": "house of lords",
+          "query": "uconn football",
           "rank": 19
         },
         {
-          "query": "benfica vs tondela",
+          "query": "genevieve bujold",
           "rank": 20
         },
         {
-          "query": "lutnick testimony",
+          "query": "nick cannon net worth",
           "rank": 21
         },
         {
-          "query": "enrique iglesias",
+          "query": "cártel de jalisco nueva generación",
           "rank": 22
         },
         {
-          "query": "kawhi leonard",
+          "query": "brittany bell",
           "rank": 23
         },
         {
-          "query": "ryan seacrest wheel of fortune",
+          "query": "cfb playoffs",
           "rank": 24
         },
         {
-          "query": "nike stock",
+          "query": "jon scheyer",
           "rank": 25
         }
       ]

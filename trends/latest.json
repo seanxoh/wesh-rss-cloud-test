@@ -6,218 +6,214 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-19T21:14:32.779Z",
-  "runId": "50540527312",
+  "capturedAt": "2026-12-20T04:55:58.559Z",
+  "runId": "50583232981",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 172225548,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-18",
+      "sourceDate": "2026-12-19",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "chargers vs 49ers",
+          "query": "cincinnati vs alabama",
           "rank": 1
         },
         {
-          "query": "49ers vs chargers",
+          "query": "tennessee vs iowa",
           "rank": 2
         },
         {
-          "query": "cincinnati vs alabama",
+          "query": "iowa vs tennessee",
           "rank": 3
         },
         {
-          "query": "real ávila vs real madrid",
+          "query": "barcelona real sociedad",
           "rank": 4
         },
         {
-          "query": "mavericks vs 76ers",
+          "query": "byu vs indiana",
           "rank": 5
         },
         {
-          "query": "lakers vs timberwolves",
+          "query": "indiana vs byu",
           "rank": 6
         },
         {
-          "query": "chargers",
+          "query": "49ers vs chargers",
           "rank": 7
         },
         {
-          "query": "anthropic cofounder 2027 predictions",
+          "query": "seahawks vs eagles",
           "rank": 8
         },
         {
-          "query": "michael durrell",
+          "query": "boise state vs texas",
           "rank": 9
         },
         {
-          "query": "donnie wahlberg",
+          "query": "barcelona vs real sociedad",
           "rank": 10
         },
         {
-          "query": "49ers",
+          "query": "luigi mangione",
           "rank": 11
         },
         {
-          "query": "thursday night football",
+          "query": "byu football",
           "rank": 12
         },
         {
-          "query": "49ers game",
+          "query": "roblox wrapped",
           "rank": 13
         },
         {
-          "query": "nfl standings 49ers",
+          "query": "walmart food product recalls",
           "rank": 14
         },
         {
-          "query": "real madrid",
+          "query": "byu",
           "rank": 15
         },
         {
-          "query": "san francisco 49ers",
+          "query": "indiana football",
           "rank": 16
         },
         {
-          "query": "alabama football",
+          "query": "knicks vs wizards",
           "rank": 17
         },
         {
-          "query": "warriors vs pacers",
+          "query": "bulls vs spurs",
           "rank": 18
         },
         {
-          "query": "doomsday",
+          "query": "chi mcbride hawaii five-0 actor",
           "rank": 19
         },
         {
-          "query": "lakers",
+          "query": "iowa football",
           "rank": 20
         },
         {
-          "query": "mu stock",
+          "query": "byu game",
           "rank": 21
         },
         {
-          "query": "college football",
+          "query": "warriors vs raptors",
           "rank": 22
         },
         {
-          "query": "76ers",
+          "query": "college football today",
           "rank": 23
         },
         {
-          "query": "dune 3",
+          "query": "tennessee football",
           "rank": 24
         },
         {
-          "query": "cinemark",
+          "query": "iu football",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-18",
+      "sourceDate": "2026-12-19",
       "table": "top_terms",
       "terms": [
         {
-          "query": "luigi mangione",
-          "rank": 2
-        },
-        {
-          "query": "bayern vs werder",
+          "query": "texas vs boise state",
           "rank": 3
         },
         {
-          "query": "roberto martinez",
+          "query": "aja wilson",
           "rank": 4
         },
         {
-          "query": "lecce vs inter",
+          "query": "unc vs kentucky",
           "rank": 5
         },
         {
-          "query": "rory mcilroy",
+          "query": "alabama football bowl game criticism",
           "rank": 6
         },
         {
-          "query": "bayern - werder bremen",
+          "query": "liverpool vs spurs",
           "rank": 7
         },
         {
-          "query": "blackhawks vs senators",
+          "query": "eagles vs seahawks",
           "rank": 8
         },
         {
-          "query": "delphi murders",
+          "query": "landman season 3 cast changes",
           "rank": 9
         },
         {
-          "query": "japan earthquakes",
+          "query": "saint-pierre milizac vs psg",
           "rank": 10
         },
         {
-          "query": "nick cannon",
+          "query": "maddux madsen",
           "rank": 11
         },
         {
-          "query": "kith lord of the rings",
+          "query": "man city vs hull",
           "rank": 12
         },
         {
-          "query": "madison brooks",
+          "query": "roma vs juventus",
           "rank": 13
         },
         {
-          "query": "indiana vs byu",
+          "query": "kirk ferentz",
           "rank": 14
         },
         {
-          "query": "lecce - inter",
+          "query": "cyberweapon",
           "rank": 15
         },
         {
-          "query": "marlo thomas moves after phil donahue",
+          "query": "saturday night live timothee chalamet / charli xcx",
           "rank": 16
         },
         {
-          "query": "bayern munich vs sv werder bremen standings",
+          "query": "south dakota vs sd state",
           "rank": 17
         },
         {
-          "query": "gypsy rose",
+          "query": "dc judge comey indictment dispute",
           "rank": 18
         },
         {
-          "query": "uconn football",
+          "query": "us population",
           "rank": 19
         },
         {
-          "query": "genevieve bujold",
+          "query": "josh heupel",
           "rank": 20
         },
         {
-          "query": "nick cannon net worth",
+          "query": "venezuelan oil shipments to china",
           "rank": 21
         },
         {
-          "query": "cártel de jalisco nueva generación",
+          "query": "saturday nfl games",
           "rank": 22
         },
         {
-          "query": "brittany bell",
+          "query": "bruins vs devils",
           "rank": 23
         },
         {
-          "query": "cfb playoffs",
+          "query": "ferris state football",
           "rank": 24
         },
         {
-          "query": "jon scheyer",
+          "query": "jamey johnson concerts canceled",
           "rank": 25
         }
       ]

@@ -6,214 +6,186 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-20T21:34:22.516Z",
-  "runId": "50682897316",
+  "capturedAt": "2026-12-21T05:34:51.797Z",
+  "runId": "50736282410",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 147924621,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-19",
+      "sourceDate": "2026-12-20",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "cincinnati vs alabama",
+          "query": "seahawks vs eagles",
           "rank": 1
         },
         {
-          "query": "tennessee vs iowa",
+          "query": "barcelona real sociedad",
           "rank": 2
         },
         {
-          "query": "iowa vs tennessee",
+          "query": "texas tech vs miami",
           "rank": 3
         },
         {
-          "query": "barcelona real sociedad",
+          "query": "miami vs texas tech",
           "rank": 4
         },
         {
-          "query": "byu vs indiana",
+          "query": "bears vs bills",
           "rank": 5
         },
         {
-          "query": "indiana vs byu",
+          "query": "ravens vs steelers",
           "rank": 6
         },
         {
-          "query": "49ers vs chargers",
+          "query": "bills vs bears",
           "rank": 7
         },
         {
-          "query": "seahawks vs eagles",
+          "query": "texas tech vs miami fl",
           "rank": 8
         },
         {
-          "query": "boise state vs texas",
+          "query": "deportivo real madrid",
           "rank": 9
         },
         {
-          "query": "barcelona vs real sociedad",
+          "query": "boise state vs texas",
           "rank": 10
         },
         {
-          "query": "luigi mangione",
+          "query": "texas vs boise state",
           "rank": 11
         },
         {
-          "query": "byu football",
+          "query": "tennessee vs iowa",
           "rank": 12
         },
         {
-          "query": "roblox wrapped",
+          "query": "iowa vs tennessee",
           "rank": 13
         },
         {
-          "query": "walmart food product recalls",
+          "query": "dolphins vs packers",
           "rank": 14
         },
         {
-          "query": "byu",
+          "query": "cowboys vs rams",
           "rank": 15
         },
         {
-          "query": "indiana football",
+          "query": "browns vs giants",
           "rank": 16
         },
         {
-          "query": "knicks vs wizards",
+          "query": "barcelona vs real sociedad",
           "rank": 17
         },
         {
-          "query": "bulls vs spurs",
+          "query": "bengals vs panthers",
           "rank": 18
         },
         {
-          "query": "chi mcbride hawaii five-0 actor",
+          "query": "deportivo vs real madrid",
           "rank": 19
         },
         {
-          "query": "iowa football",
+          "query": "falcons vs commanders",
           "rank": 20
         },
         {
-          "query": "byu game",
+          "query": "saints vs buccaneers",
           "rank": 21
         },
         {
-          "query": "warriors vs raptors",
+          "query": "broncos vs raiders",
           "rank": 22
         },
         {
-          "query": "college football today",
+          "query": "arsenal vs man utd",
           "rank": 23
         },
         {
-          "query": "tennessee football",
+          "query": "lakers vs nuggets",
           "rank": 24
         },
         {
-          "query": "iu football",
+          "query": "jaguars vs texans",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-19",
+      "sourceDate": "2026-12-20",
       "table": "top_terms",
       "terms": [
         {
-          "query": "texas vs boise state",
-          "rank": 3
-        },
-        {
-          "query": "aja wilson",
-          "rank": 4
-        },
-        {
-          "query": "unc vs kentucky",
-          "rank": 5
-        },
-        {
-          "query": "alabama football bowl game criticism",
-          "rank": 6
-        },
-        {
-          "query": "liverpool vs spurs",
-          "rank": 7
-        },
-        {
-          "query": "eagles vs seahawks",
-          "rank": 8
-        },
-        {
-          "query": "landman season 3 cast changes",
+          "query": "jets vs cardinals",
           "rank": 9
         },
         {
-          "query": "saint-pierre milizac vs psg",
+          "query": "colts vs titans",
           "rank": 10
         },
         {
-          "query": "maddux madsen",
+          "query": "bengals vs carolina panthers",
           "rank": 11
         },
         {
-          "query": "man city vs hull",
-          "rank": 12
-        },
-        {
-          "query": "roma vs juventus",
+          "query": "antti niemi",
           "rank": 13
         },
         {
-          "query": "kirk ferentz",
+          "query": "rams",
           "rank": 14
         },
         {
-          "query": "cyberweapon",
+          "query": "steelers nfl standings",
           "rank": 15
         },
         {
-          "query": "saturday night live timothee chalamet / charli xcx",
+          "query": "pitt vs louisville volleyball",
           "rank": 16
         },
         {
-          "query": "south dakota vs sd state",
+          "query": "cleveland browns vs new york giants",
           "rank": 17
         },
         {
-          "query": "dc judge comey indictment dispute",
+          "query": "rockets vs raptors",
           "rank": 18
         },
         {
-          "query": "us population",
+          "query": "wizards vs nets",
           "rank": 19
         },
         {
-          "query": "josh heupel",
+          "query": "deportivo de la coruna vs real madrid standings",
           "rank": 20
         },
         {
-          "query": "venezuelan oil shipments to china",
+          "query": "brecken merrill playing tate dutton",
           "rank": 21
         },
         {
-          "query": "saturday nfl games",
+          "query": "suns vs grizzlies",
           "rank": 22
         },
         {
-          "query": "bruins vs devils",
+          "query": "spacex",
           "rank": 23
         },
         {
-          "query": "ferris state football",
+          "query": "annie potts",
           "rank": 24
         },
         {
-          "query": "jamey johnson concerts canceled",
+          "query": "jazz vs cavaliers",
           "rank": 25
         }
       ]

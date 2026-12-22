@@ -6,186 +6,222 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-22T00:30:58.330Z",
-  "runId": "50935692549",
+  "capturedAt": "2026-12-22T13:56:51.537Z",
+  "runId": "51075457177",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 176994100,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-20",
+      "sourceDate": "2026-12-21",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "seahawks vs eagles",
+          "query": "cowboys vs rams",
           "rank": 1
         },
         {
-          "query": "barcelona real sociedad",
+          "query": "broncos vs raiders",
           "rank": 2
         },
         {
-          "query": "texas tech vs miami",
+          "query": "ravens vs steelers",
           "rank": 3
         },
         {
-          "query": "miami vs texas tech",
+          "query": "lions vs vikings",
           "rank": 4
         },
         {
-          "query": "bears vs bills",
+          "query": "deportivo real madrid",
           "rank": 5
         },
         {
-          "query": "ravens vs steelers",
+          "query": "dolphins vs packers",
           "rank": 6
         },
         {
-          "query": "bills vs bears",
+          "query": "browns vs giants",
           "rank": 7
         },
         {
-          "query": "texas tech vs miami fl",
+          "query": "frankie valli",
           "rank": 8
         },
         {
-          "query": "deportivo real madrid",
+          "query": "bengals vs panthers",
           "rank": 9
         },
         {
-          "query": "boise state vs texas",
+          "query": "cj vanston",
           "rank": 10
         },
         {
-          "query": "texas vs boise state",
+          "query": "saints vs buccaneers",
           "rank": 11
         },
         {
-          "query": "tennessee vs iowa",
+          "query": "deportivo vs real madrid",
           "rank": 12
         },
         {
-          "query": "iowa vs tennessee",
+          "query": "falcons vs commanders",
           "rank": 13
         },
         {
-          "query": "dolphins vs packers",
+          "query": "lance henriksen",
           "rank": 14
         },
         {
-          "query": "cowboys vs rams",
+          "query": "jaguars vs texans",
           "rank": 15
         },
         {
-          "query": "browns vs giants",
+          "query": "bears vs bills",
           "rank": 16
         },
         {
-          "query": "barcelona vs real sociedad",
+          "query": "colts vs titans",
           "rank": 17
         },
         {
-          "query": "bengals vs panthers",
+          "query": "bills vs bears",
           "rank": 18
         },
         {
-          "query": "deportivo vs real madrid",
+          "query": "texas tech vs miami fl",
           "rank": 19
         },
         {
-          "query": "falcons vs commanders",
+          "query": "texas tech vs miami",
           "rank": 20
         },
         {
-          "query": "saints vs buccaneers",
+          "query": "miami vs texas tech",
           "rank": 21
         },
         {
-          "query": "broncos vs raiders",
+          "query": "lakers vs nuggets",
           "rank": 22
         },
         {
-          "query": "arsenal vs man utd",
+          "query": "vikings",
           "rank": 23
         },
         {
-          "query": "lakers vs nuggets",
+          "query": "pse outage map",
           "rank": 24
         },
         {
-          "query": "jaguars vs texans",
+          "query": "vikings game",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-20",
+      "sourceDate": "2026-12-21",
       "table": "top_terms",
       "terms": [
         {
-          "query": "jets vs cardinals",
-          "rank": 9
+          "query": "trump accounts",
+          "rank": 1
         },
         {
-          "query": "colts vs titans",
-          "rank": 10
+          "query": "kevin durant",
+          "rank": 2
         },
         {
-          "query": "bengals vs carolina panthers",
-          "rank": 11
+          "query": "chelsea vs aston villa",
+          "rank": 3
         },
         {
-          "query": "antti niemi",
-          "rank": 13
+          "query": "athletic - real betis",
+          "rank": 4
         },
         {
-          "query": "rams",
-          "rank": 14
+          "query": "opus 5.6",
+          "rank": 5
         },
         {
-          "query": "steelers nfl standings",
-          "rank": 15
+          "query": "chelsea - aston villa",
+          "rank": 6
         },
         {
-          "query": "pitt vs louisville volleyball",
-          "rank": 16
+          "query": "sophie cunningham",
+          "rank": 7
         },
         {
-          "query": "cleveland browns vs new york giants",
-          "rank": 17
-        },
-        {
-          "query": "rockets vs raptors",
-          "rank": 18
-        },
-        {
-          "query": "wizards vs nets",
-          "rank": 19
-        },
-        {
-          "query": "deportivo de la coruna vs real madrid standings",
-          "rank": 20
-        },
-        {
-          "query": "brecken merrill playing tate dutton",
-          "rank": 21
-        },
-        {
-          "query": "suns vs grizzlies",
-          "rank": 22
+          "query": "military academy cancels kagan visit",
+          "rank": 8
         },
         {
           "query": "spacex",
+          "rank": 9
+        },
+        {
+          "query": "capitals vs maple leafs",
+          "rank": 10
+        },
+        {
+          "query": "bryce underwood",
+          "rank": 11
+        },
+        {
+          "query": "openai wedding",
+          "rank": 12
+        },
+        {
+          "query": "fbi rush document production congress",
+          "rank": 13
+        },
+        {
+          "query": "is today the shortest day of the year",
+          "rank": 14
+        },
+        {
+          "query": "texas state football",
+          "rank": 15
+        },
+        {
+          "query": "famalicão vs porto",
+          "rank": 16
+        },
+        {
+          "query": "peso mexicano",
+          "rank": 17
+        },
+        {
+          "query": "big brother",
+          "rank": 18
+        },
+        {
+          "query": "kelly morrison",
+          "rank": 19
+        },
+        {
+          "query": "costco tariff refunds lower prices",
+          "rank": 20
+        },
+        {
+          "query": "white house staffers exiting",
+          "rank": 21
+        },
+        {
+          "query": "taika waititi",
+          "rank": 22
+        },
+        {
+          "query": "boston college hockey",
           "rank": 23
         },
         {
-          "query": "annie potts",
+          "query": "friday the 13th",
           "rank": 24
         },
         {
-          "query": "jazz vs cavaliers",
+          "query": "rashod bateman",
           "rank": 25
         }
       ]

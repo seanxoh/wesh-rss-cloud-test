@@ -6,27 +6,27 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-22T23:02:50.989Z",
-  "runId": "51192994966",
+  "capturedAt": "2026-12-23T05:57:25.628Z",
+  "runId": "51260968591",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 179249920,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-21",
+      "sourceDate": "2026-12-22",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "cowboys vs rams",
+          "query": "patriots vs chiefs",
           "rank": 1
         },
         {
-          "query": "broncos vs raiders",
+          "query": "frankie valli",
           "rank": 2
         },
         {
-          "query": "ravens vs steelers",
+          "query": "richard portnow",
           "rank": 3
         },
         {
@@ -34,194 +34,194 @@
           "rank": 4
         },
         {
-          "query": "deportivo real madrid",
+          "query": "social security payment schedule change",
           "rank": 5
         },
         {
-          "query": "dolphins vs packers",
+          "query": "pacers vs lakers",
           "rank": 6
         },
         {
-          "query": "browns vs giants",
+          "query": "ruby tuesday restaurant closures",
           "rank": 7
         },
         {
-          "query": "frankie valli",
+          "query": "trump accounts",
           "rank": 8
         },
         {
-          "query": "bengals vs panthers",
+          "query": "tommy devito",
           "rank": 9
         },
         {
-          "query": "cj vanston",
+          "query": "trump accounts for kids",
           "rank": 10
         },
         {
-          "query": "saints vs buccaneers",
+          "query": "flood watch",
           "rank": 11
         },
         {
-          "query": "deportivo vs real madrid",
+          "query": "new england patriots vs kansas city chiefs",
           "rank": 12
         },
         {
-          "query": "falcons vs commanders",
+          "query": "lauren boebert",
           "rank": 13
         },
         {
-          "query": "lance henriksen",
+          "query": "76ers vs hornets",
           "rank": 14
         },
         {
-          "query": "jaguars vs texans",
+          "query": "knicks vs cavaliers",
           "rank": 15
         },
         {
-          "query": "bears vs bills",
+          "query": "monday night football",
           "rank": 16
         },
         {
-          "query": "colts vs titans",
+          "query": "bucks vs spurs",
           "rank": 17
         },
         {
-          "query": "bills vs bears",
+          "query": "pse outage map",
           "rank": 18
         },
         {
-          "query": "texas tech vs miami fl",
+          "query": "patriots",
           "rank": 19
         },
         {
-          "query": "texas tech vs miami",
+          "query": "kevin durant",
           "rank": 20
         },
         {
-          "query": "miami vs texas tech",
+          "query": "chiefs",
           "rank": 21
         },
         {
-          "query": "lakers vs nuggets",
+          "query": "new england patriots",
           "rank": 22
         },
         {
-          "query": "vikings",
+          "query": "tornado watch",
           "rank": 23
         },
         {
-          "query": "pse outage map",
+          "query": "spacex stock",
           "rank": 24
         },
         {
-          "query": "vikings game",
+          "query": "chiefs game",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-21",
+      "sourceDate": "2026-12-22",
       "table": "top_terms",
       "terms": [
         {
-          "query": "trump accounts",
+          "query": "legend of zelda movie",
           "rank": 1
         },
         {
-          "query": "kevin durant",
+          "query": "inter vs lazio",
           "rank": 2
         },
         {
-          "query": "chelsea vs aston villa",
+          "query": "grand theft auto vi",
           "rank": 3
         },
         {
-          "query": "athletic - real betis",
+          "query": "social security",
           "rank": 4
         },
         {
-          "query": "opus 5.6",
+          "query": "inter - lazio",
           "rank": 5
         },
         {
-          "query": "chelsea - aston villa",
+          "query": "shannon brown",
           "rank": 6
         },
         {
-          "query": "sophie cunningham",
+          "query": "ralphe armstrong",
           "rank": 7
         },
         {
-          "query": "military academy cancels kagan visit",
+          "query": "delaware football",
           "rank": 8
         },
         {
-          "query": "spacex",
+          "query": "costco kirkland signature product changes",
           "rank": 9
         },
         {
-          "query": "capitals vs maple leafs",
+          "query": "xbox outage",
           "rank": 10
         },
         {
-          "query": "bryce underwood",
+          "query": "xavier miles",
           "rank": 11
         },
         {
-          "query": "openai wedding",
+          "query": "cedar park",
           "rank": 12
         },
         {
-          "query": "fbi rush document production congress",
+          "query": "fire country",
           "rank": 13
         },
         {
-          "query": "is today the shortest day of the year",
+          "query": "dementia jab",
           "rank": 14
         },
         {
-          "query": "texas state football",
+          "query": "sheridan refunded jennifer lawrence lessons",
           "rank": 15
         },
         {
-          "query": "famalicão vs porto",
+          "query": "georgia southern football",
           "rank": 16
         },
         {
-          "query": "peso mexicano",
+          "query": "meghan harry family outing london",
           "rank": 17
         },
         {
-          "query": "big brother",
+          "query": "tragedy khadafi",
           "rank": 18
         },
         {
-          "query": "kelly morrison",
+          "query": "uli latukefu",
           "rank": 19
         },
         {
-          "query": "costco tariff refunds lower prices",
+          "query": "rockstar reason no gta 6 postgame",
           "rank": 20
         },
         {
-          "query": "white house staffers exiting",
+          "query": "avengers doomsday audience scores drop",
           "rank": 21
         },
         {
-          "query": "taika waititi",
+          "query": "japan",
           "rank": 22
         },
         {
-          "query": "boston college hockey",
+          "query": "andy dalton passes joe montana",
           "rank": 23
         },
         {
-          "query": "friday the 13th",
+          "query": "diego maradona",
           "rank": 24
         },
         {
-          "query": "rashod bateman",
+          "query": "alan ritchson prime video viewership",
           "rank": 25
         }
       ]

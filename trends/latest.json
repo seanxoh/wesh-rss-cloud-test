@@ -6,222 +6,222 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-23T22:53:49.980Z",
-  "runId": "51457795437",
+  "capturedAt": "2026-12-24T05:59:22.900Z",
+  "runId": "51522400252",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 182936260,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-22",
+      "sourceDate": "2026-12-23",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "patriots vs chiefs",
+          "query": "clint eastwood",
           "rank": 1
         },
         {
-          "query": "frankie valli",
+          "query": "clint eastwood movies",
           "rank": 2
         },
         {
-          "query": "richard portnow",
+          "query": "did clint eastwood die",
           "rank": 3
         },
         {
-          "query": "lions vs vikings",
+          "query": "patriots vs chiefs",
           "rank": 4
         },
         {
-          "query": "social security payment schedule change",
+          "query": "mavericks vs warriors",
           "rank": 5
         },
         {
-          "query": "pacers vs lakers",
+          "query": "tornado watch",
           "rank": 6
         },
         {
-          "query": "ruby tuesday restaurant closures",
+          "query": "clint eastwood cause of death",
           "rank": 7
         },
         {
-          "query": "trump accounts",
+          "query": "ruby tuesday restaurant closures",
           "rank": 8
         },
         {
-          "query": "tommy devito",
+          "query": "pistons vs thunder",
           "rank": 9
         },
         {
-          "query": "trump accounts for kids",
+          "query": "pacers vs lakers",
           "rank": 10
         },
         {
-          "query": "flood watch",
+          "query": "amanda bynes",
           "rank": 11
         },
         {
-          "query": "new england patriots vs kansas city chiefs",
+          "query": "orang",
           "rank": 12
         },
         {
-          "query": "lauren boebert",
+          "query": "preparing for days without electricity",
           "rank": 13
         },
         {
-          "query": "76ers vs hornets",
+          "query": "richard portnow",
           "rank": 14
         },
         {
-          "query": "knicks vs cavaliers",
+          "query": "clint eastwood children",
           "rank": 15
         },
         {
-          "query": "monday night football",
+          "query": "bucks vs spurs",
           "rank": 16
         },
         {
-          "query": "bucks vs spurs",
+          "query": "shannon brown",
           "rank": 17
         },
         {
-          "query": "pse outage map",
+          "query": "flood watch",
           "rank": 18
         },
         {
-          "query": "patriots",
+          "query": "tommy devito",
           "rank": 19
         },
         {
-          "query": "kevin durant",
+          "query": "january 1 grocery additive ban",
           "rank": 20
         },
         {
-          "query": "chiefs",
+          "query": "christmas 2026",
           "rank": 21
         },
         {
-          "query": "new england patriots",
+          "query": "social security payment schedule change",
           "rank": 22
         },
         {
-          "query": "tornado watch",
+          "query": "patriots",
           "rank": 23
         },
         {
-          "query": "spacex stock",
+          "query": "chiefs",
           "rank": 24
         },
         {
-          "query": "chiefs game",
+          "query": "abeto",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-22",
+      "sourceDate": "2026-12-23",
       "table": "top_terms",
       "terms": [
         {
-          "query": "legend of zelda movie",
+          "query": "al-ahli vs al-nassr",
           "rank": 1
         },
         {
-          "query": "inter vs lazio",
+          "query": "louisiana vs jax state",
           "rank": 2
         },
         {
-          "query": "grand theft auto vi",
+          "query": "colossal biosciences dire wolf project",
           "rank": 3
         },
         {
-          "query": "social security",
+          "query": "utsa vs air force",
           "rank": 4
         },
         {
-          "query": "inter - lazio",
+          "query": "steelers tight end contract ended",
           "rank": 5
         },
         {
-          "query": "shannon brown",
+          "query": "2027 prime-time tv lineup changes",
           "rank": 6
         },
         {
-          "query": "ralphe armstrong",
+          "query": "supreme court of the united states",
           "rank": 7
         },
         {
-          "query": "delaware football",
+          "query": "nj state of emergency",
           "rank": 8
         },
         {
-          "query": "costco kirkland signature product changes",
+          "query": "cooper rush",
           "rank": 9
         },
         {
-          "query": "xbox outage",
+          "query": "the further mis-adventures of cliff booth",
           "rank": 10
         },
         {
-          "query": "xavier miles",
+          "query": "is the post office open on christmas eve",
           "rank": 11
         },
         {
-          "query": "cedar park",
+          "query": "devin royal",
           "rank": 12
         },
         {
-          "query": "fire country",
+          "query": "uconn vs villanova",
           "rank": 13
         },
         {
-          "query": "dementia jab",
+          "query": "is the stock market open on christmas eve",
           "rank": 14
         },
         {
-          "query": "sheridan refunded jennifer lawrence lessons",
+          "query": "kentucky state police",
           "rank": 15
         },
         {
-          "query": "georgia southern football",
+          "query": "werwulf",
           "rank": 16
         },
         {
-          "query": "meghan harry family outing london",
+          "query": "professor x fate avengers doomsday",
           "rank": 17
         },
         {
-          "query": "tragedy khadafi",
+          "query": "beach",
           "rank": 18
         },
         {
-          "query": "uli latukefu",
+          "query": "eric winter the rookie",
           "rank": 19
         },
         {
-          "query": "rockstar reason no gta 6 postgame",
+          "query": "georgetown vs uconn",
           "rank": 20
         },
         {
-          "query": "avengers doomsday audience scores drop",
+          "query": "511",
           "rank": 21
         },
         {
-          "query": "japan",
+          "query": "jake paul next fight",
           "rank": 22
         },
         {
-          "query": "andy dalton passes joe montana",
+          "query": "curry barker",
           "rank": 23
         },
         {
-          "query": "diego maradona",
+          "query": "boise state vs new mexico",
           "rank": 24
         },
         {
-          "query": "alan ritchson prime video viewership",
+          "query": "bobby shantz",
           "rank": 25
         }
       ]

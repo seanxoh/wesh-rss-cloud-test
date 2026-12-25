@@ -6,15 +6,15 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-24T22:50:43.539Z",
-  "runId": "51681357104",
+  "capturedAt": "2026-12-25T05:56:27.819Z",
+  "runId": "51735531846",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 183852998,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-23",
+      "sourceDate": "2026-12-24",
       "table": "top_rising_terms",
       "terms": [
         {
@@ -26,202 +26,198 @@
           "rank": 2
         },
         {
-          "query": "did clint eastwood die",
+          "query": "clint eastwood cause of death",
           "rank": 3
         },
         {
-          "query": "patriots vs chiefs",
+          "query": "walmart christmas eve hours",
           "rank": 4
         },
         {
-          "query": "mavericks vs warriors",
+          "query": "irs refundable tax credit regulations",
           "rank": 5
         },
         {
-          "query": "tornado watch",
+          "query": "mavericks vs warriors",
           "rank": 6
         },
         {
-          "query": "clint eastwood cause of death",
+          "query": "christmas 2026",
           "rank": 7
         },
         {
-          "query": "ruby tuesday restaurant closures",
+          "query": "warriors vs clippers",
           "rank": 8
         },
         {
-          "query": "pistons vs thunder",
+          "query": "spurs vs nets",
           "rank": 9
         },
         {
-          "query": "pacers vs lakers",
+          "query": "norad santa tracker",
           "rank": 10
         },
         {
-          "query": "amanda bynes",
+          "query": "jazz vs knicks",
           "rank": 11
         },
         {
-          "query": "orang",
+          "query": "steam giveaway ending december 24",
           "rank": 12
         },
         {
-          "query": "preparing for days without electricity",
+          "query": "trail blazers vs celtics",
           "rank": 13
         },
         {
-          "query": "richard portnow",
+          "query": "pistons vs thunder",
           "rank": 14
         },
         {
-          "query": "clint eastwood children",
+          "query": "nuggets vs lakers",
           "rank": 15
         },
         {
-          "query": "bucks vs spurs",
+          "query": "santa tracker",
           "rank": 16
         },
         {
-          "query": "shannon brown",
+          "query": "clint eastwood cause of passing",
           "rank": 17
         },
         {
-          "query": "flood watch",
+          "query": "walmart hours",
           "rank": 18
         },
         {
-          "query": "tommy devito",
+          "query": "target hours",
           "rank": 19
         },
         {
-          "query": "january 1 grocery additive ban",
+          "query": "merry christmas",
           "rank": 20
         },
         {
-          "query": "christmas 2026",
+          "query": "navidad",
           "rank": 21
         },
         {
-          "query": "social security payment schedule change",
+          "query": "christmas",
           "rank": 22
         },
         {
-          "query": "patriots",
+          "query": "dollar general",
           "rank": 23
         },
         {
-          "query": "chiefs",
+          "query": "liquor store near me",
           "rank": 24
         },
         {
-          "query": "abeto",
+          "query": "football games today",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-23",
+      "sourceDate": "2026-12-24",
       "table": "top_terms",
       "terms": [
         {
-          "query": "al-ahli vs al-nassr",
+          "query": "what time does walmart close today",
           "rank": 1
         },
         {
-          "query": "louisiana vs jax state",
-          "rank": 2
-        },
-        {
-          "query": "colossal biosciences dire wolf project",
+          "query": "where is santa",
           "rank": 3
         },
         {
-          "query": "utsa vs air force",
+          "query": "where to watch jake paul fight",
           "rank": 4
         },
         {
-          "query": "steelers tight end contract ended",
+          "query": "standard deduction changes 2027",
           "rank": 5
         },
         {
-          "query": "2027 prime-time tv lineup changes",
+          "query": "kroger",
           "rank": 6
         },
         {
-          "query": "supreme court of the united states",
+          "query": "27 year old quarterback retiring",
           "rank": 7
         },
         {
-          "query": "nj state of emergency",
+          "query": "dollar general christmas eve hours",
           "rank": 8
         },
         {
-          "query": "cooper rush",
+          "query": "sports on today",
           "rank": 9
         },
         {
-          "query": "the further mis-adventures of cliff booth",
+          "query": "xo kitty season 4",
           "rank": 10
         },
         {
-          "query": "is the post office open on christmas eve",
+          "query": "eagles vs texans",
           "rank": 11
         },
         {
-          "query": "devin royal",
+          "query": "ford suv toxic fumes recall",
           "rank": 12
         },
         {
-          "query": "uconn vs villanova",
+          "query": "netflix r-rated thriller views",
           "rank": 13
         },
         {
-          "query": "is the stock market open on christmas eve",
+          "query": "philadelphia weather",
           "rank": 14
         },
         {
-          "query": "kentucky state police",
+          "query": "feliz noche buena",
           "rank": 15
         },
         {
-          "query": "werwulf",
+          "query": "carl alty",
           "rank": 16
         },
         {
-          "query": "professor x fate avengers doomsday",
+          "query": "what time does target close today",
           "rank": 17
         },
         {
-          "query": "beach",
+          "query": "nfl games tomorrow",
           "rank": 18
         },
         {
-          "query": "eric winter the rookie",
+          "query": "500000 scratch off sold before christmas",
           "rank": 19
         },
         {
-          "query": "georgetown vs uconn",
+          "query": "nfl game today",
           "rank": 20
         },
         {
-          "query": "511",
+          "query": "christmas eve football games",
           "rank": 21
         },
         {
-          "query": "jake paul next fight",
+          "query": "what time does heb close on christmas eve",
           "rank": 22
         },
         {
-          "query": "curry barker",
+          "query": "terence crawford middleweight title offer",
           "rank": 23
         },
         {
-          "query": "boise state vs new mexico",
+          "query": "emma heming willis",
           "rank": 24
         },
         {
-          "query": "bobby shantz",
+          "query": "when does harry potter come out",
           "rank": 25
         }
       ]

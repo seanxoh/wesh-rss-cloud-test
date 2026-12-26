@@ -6,218 +6,214 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-25T22:51:03.346Z",
-  "runId": "51860046149",
+  "capturedAt": "2026-12-26T05:49:24.405Z",
+  "runId": "51905164111",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 167658516,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-24",
+      "sourceDate": "2026-12-25",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "clint eastwood",
+          "query": "texans vs eagles",
           "rank": 1
         },
         {
-          "query": "clint eastwood movies",
+          "query": "packers vs bears",
           "rank": 2
         },
         {
-          "query": "clint eastwood cause of death",
+          "query": "bears vs packers",
           "rank": 3
         },
         {
-          "query": "walmart christmas eve hours",
+          "query": "stores open on christmas day",
           "rank": 4
         },
         {
-          "query": "irs refundable tax credit regulations",
+          "query": "spurs vs knicks",
           "rank": 5
         },
         {
-          "query": "mavericks vs warriors",
+          "query": "stores open on christmas",
           "rank": 6
         },
         {
-          "query": "christmas 2026",
+          "query": "grocery stores open on christmas",
           "rank": 7
         },
         {
-          "query": "warriors vs clippers",
+          "query": "what stores are open on christmas",
           "rank": 8
         },
         {
-          "query": "spurs vs nets",
+          "query": "norad santa tracker",
           "rank": 9
         },
         {
-          "query": "norad santa tracker",
+          "query": "bills vs broncos",
           "rank": 10
         },
         {
-          "query": "jazz vs knicks",
+          "query": "santa tracker",
           "rank": 11
         },
         {
-          "query": "steam giveaway ending december 24",
+          "query": "santa tracker 2026",
           "rank": 12
         },
         {
-          "query": "trail blazers vs celtics",
+          "query": "norad",
           "rank": 13
         },
         {
-          "query": "pistons vs thunder",
+          "query": "what stores are open on christmas day",
           "rank": 14
         },
         {
-          "query": "nuggets vs lakers",
+          "query": "is walmart open on christmas day",
           "rank": 15
         },
         {
-          "query": "santa tracker",
+          "query": "hank williams jr fan prayers",
           "rank": 16
         },
         {
-          "query": "clint eastwood cause of passing",
+          "query": "heat vs celtics",
           "rank": 17
         },
         {
-          "query": "walmart hours",
+          "query": "jake paul",
           "rank": 18
         },
         {
-          "query": "target hours",
+          "query": "norad santa tracker 2026",
           "rank": 19
         },
         {
-          "query": "merry christmas",
+          "query": "texans",
           "rank": 20
         },
         {
-          "query": "navidad",
+          "query": "jake paul vs cedric doumbe",
           "rank": 21
         },
         {
-          "query": "christmas",
+          "query": "where is santa right now",
           "rank": 22
         },
         {
-          "query": "dollar general",
+          "query": "cedric doumbe",
           "rank": 23
         },
         {
-          "query": "liquor store near me",
+          "query": "whats open on christmas day",
           "rank": 24
         },
         {
-          "query": "football games today",
+          "query": "packers",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-24",
+      "sourceDate": "2026-12-25",
       "table": "top_terms",
       "terms": [
         {
-          "query": "what time does walmart close today",
+          "query": "nfl",
           "rank": 1
         },
         {
-          "query": "where is santa",
-          "rank": 3
+          "query": "nfl games today",
+          "rank": 2
         },
         {
-          "query": "where to watch jake paul fight",
-          "rank": 4
-        },
-        {
-          "query": "standard deduction changes 2027",
+          "query": "bo nix",
           "rank": 5
         },
         {
-          "query": "kroger",
+          "query": "nba",
           "rank": 6
         },
         {
-          "query": "27 year old quarterback retiring",
+          "query": "football games today",
           "rank": 7
         },
         {
-          "query": "dollar general christmas eve hours",
+          "query": "restaurants open near me on christmas day",
           "rank": 8
         },
         {
-          "query": "sports on today",
+          "query": "76ers vs lakers",
           "rank": 9
         },
         {
-          "query": "xo kitty season 4",
+          "query": "nfl games",
           "rank": 10
         },
         {
-          "query": "eagles vs texans",
+          "query": "kyle monangai",
           "rank": 11
         },
         {
-          "query": "ford suv toxic fumes recall",
+          "query": "netflix",
           "rank": 12
         },
         {
-          "query": "netflix r-rated thriller views",
+          "query": "harry potter tv series cast",
           "rank": 13
         },
         {
-          "query": "philadelphia weather",
+          "query": "nfl schedule",
           "rank": 14
         },
         {
-          "query": "feliz noche buena",
+          "query": "singer",
           "rank": 15
         },
         {
-          "query": "carl alty",
+          "query": "jeffery simmons",
           "rank": 16
         },
         {
-          "query": "what time does target close today",
+          "query": "noah eagle",
           "rank": 17
         },
         {
-          "query": "nfl games tomorrow",
+          "query": "espn",
           "rank": 18
         },
         {
-          "query": "500000 scratch off sold before christmas",
+          "query": "nfl standings",
           "rank": 19
         },
         {
-          "query": "nfl game today",
+          "query": "denver weather",
           "rank": 20
         },
         {
-          "query": "christmas eve football games",
+          "query": "nfl scores today",
           "rank": 21
         },
         {
-          "query": "what time does heb close on christmas eve",
+          "query": "what food is open christmas day",
           "rank": 22
         },
         {
-          "query": "terence crawford middleweight title offer",
+          "query": "fox news politics",
           "rank": 23
         },
         {
-          "query": "emma heming willis",
+          "query": "luke kuechly",
           "rank": 24
         },
         {
-          "query": "when does harry potter come out",
+          "query": "savion williams",
           "rank": 25
         }
       ]

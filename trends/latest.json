@@ -6,214 +6,218 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-26T21:46:54.830Z",
-  "runId": "52013338424",
+  "capturedAt": "2026-12-27T05:41:01.072Z",
+  "runId": "52064087373",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 172353699,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-25",
+      "sourceDate": "2026-12-26",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "texans vs eagles",
+          "query": "rams vs seahawks",
           "rank": 1
         },
         {
-          "query": "packers vs bears",
+          "query": "bills vs broncos",
           "rank": 2
         },
         {
-          "query": "bears vs packers",
+          "query": "broncos vs bills",
           "rank": 3
         },
         {
-          "query": "stores open on christmas day",
+          "query": "packers vs bears",
           "rank": 4
         },
         {
-          "query": "spurs vs knicks",
+          "query": "bears vs packers",
           "rank": 5
         },
         {
-          "query": "stores open on christmas",
+          "query": "bengals vs colts",
           "rank": 6
         },
         {
-          "query": "grocery stores open on christmas",
+          "query": "hank williams jr fan prayers",
           "rank": 7
         },
         {
-          "query": "what stores are open on christmas",
+          "query": "76ers vs lakers",
           "rank": 8
         },
         {
-          "query": "norad santa tracker",
+          "query": "lakers vs 76ers",
           "rank": 9
         },
         {
-          "query": "bills vs broncos",
+          "query": "spurs vs knicks",
           "rank": 10
         },
         {
-          "query": "santa tracker",
+          "query": "zaire franklin",
           "rank": 11
         },
         {
-          "query": "santa tracker 2026",
+          "query": "kyle monangai",
           "rank": 12
         },
         {
-          "query": "norad",
+          "query": "texans vs eagles",
           "rank": 13
         },
         {
-          "query": "what stores are open on christmas day",
+          "query": "ssa 2027 benefit modifications",
           "rank": 14
         },
         {
-          "query": "is walmart open on christmas day",
+          "query": "rams",
           "rank": 15
         },
         {
-          "query": "hank williams jr fan prayers",
+          "query": "thunder vs timberwolves",
           "rank": 16
         },
         {
-          "query": "heat vs celtics",
+          "query": "nuggets vs warriors",
           "rank": 17
         },
         {
-          "query": "jake paul",
+          "query": "heat vs celtics",
           "rank": 18
         },
         {
-          "query": "norad santa tracker 2026",
+          "query": "seahawks",
           "rank": 19
         },
         {
-          "query": "texans",
+          "query": "fast food open on christmas day",
           "rank": 20
         },
         {
-          "query": "jake paul vs cedric doumbe",
+          "query": "packers",
           "rank": 21
         },
         {
-          "query": "where is santa right now",
+          "query": "newcastle vs man city",
           "rank": 22
         },
         {
-          "query": "cedric doumbe",
+          "query": "broncos",
           "rank": 23
         },
         {
-          "query": "whats open on christmas day",
+          "query": "seahawks game",
           "rank": 24
         },
         {
-          "query": "packers",
+          "query": "is mcdonald's open on christmas day",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-25",
+      "sourceDate": "2026-12-26",
       "table": "top_terms",
       "terms": [
         {
-          "query": "nfl",
+          "query": "bengals",
           "rank": 1
         },
         {
-          "query": "nfl games today",
-          "rank": 2
+          "query": "illinois vs unc",
+          "rank": 3
         },
         {
-          "query": "bo nix",
+          "query": "trail blazers vs wizards",
+          "rank": 4
+        },
+        {
+          "query": "hornets vs hawks",
           "rank": 5
         },
         {
-          "query": "nba",
+          "query": "virginia vs northwestern",
           "rank": 6
         },
         {
-          "query": "football games today",
+          "query": "jmu football",
           "rank": 7
         },
         {
-          "query": "restaurants open near me on christmas day",
+          "query": "hull vs liverpool",
           "rank": 8
         },
         {
-          "query": "76ers vs lakers",
+          "query": "chase brown",
           "rank": 9
         },
         {
-          "query": "nfl games",
+          "query": "pacers vs jazz",
           "rank": 10
         },
         {
-          "query": "kyle monangai",
+          "query": "nfl network",
           "rank": 11
         },
         {
-          "query": "netflix",
+          "query": "demi moore christmas family photos",
           "rank": 12
         },
         {
-          "query": "harry potter tv series cast",
+          "query": "xbox game pass game removals",
           "rank": 13
         },
         {
-          "query": "nfl schedule",
+          "query": "scott bakula designing women exit",
           "rank": 14
         },
         {
-          "query": "singer",
+          "query": "jessica biel",
           "rank": 15
         },
         {
-          "query": "jeffery simmons",
+          "query": "anthony richardson",
           "rank": 16
         },
         {
-          "query": "noah eagle",
+          "query": "uva football",
           "rank": 17
         },
         {
-          "query": "espn",
+          "query": "pelicans vs nets",
           "rank": 18
         },
         {
-          "query": "nfl standings",
+          "query": "nascar",
           "rank": 19
         },
         {
-          "query": "denver weather",
+          "query": "mike gesicki",
           "rank": 20
         },
         {
-          "query": "nfl scores today",
+          "query": "commanders vs vikings",
           "rank": 21
         },
         {
-          "query": "what food is open christmas day",
+          "query": "world juniors 2027",
           "rank": 22
         },
         {
-          "query": "fox news politics",
+          "query": "meghan markle christmas photo",
           "rank": 23
         },
         {
-          "query": "luke kuechly",
+          "query": "marshall vs central mi",
           "rank": 24
         },
         {
-          "query": "savion williams",
+          "query": "amazon action movie streaming success",
           "rank": 25
         }
       ]

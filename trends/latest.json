@@ -6,218 +6,194 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-27T22:14:00.986Z",
-  "runId": "52179531346",
+  "capturedAt": "2026-12-28T06:22:48.805Z",
+  "runId": "52238811112",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 150976233,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-26",
+      "sourceDate": "2026-12-27",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "rams vs seahawks",
+          "query": "commanders vs vikings",
           "rank": 1
         },
         {
-          "query": "bills vs broncos",
+          "query": "bengals vs colts",
           "rank": 2
         },
         {
-          "query": "broncos vs bills",
+          "query": "browns vs ravens",
           "rank": 3
         },
         {
-          "query": "packers vs bears",
+          "query": "patriots vs jets",
           "rank": 4
         },
         {
-          "query": "bears vs packers",
+          "query": "panthers vs steelers",
           "rank": 5
         },
         {
-          "query": "bengals vs colts",
+          "query": "49ers vs chiefs",
           "rank": 6
         },
         {
-          "query": "hank williams jr fan prayers",
+          "query": "henley gray",
           "rank": 7
         },
         {
-          "query": "76ers vs lakers",
+          "query": "buccaneers vs falcons",
           "rank": 8
         },
         {
-          "query": "lakers vs 76ers",
+          "query": "chargers vs dolphins",
           "rank": 9
         },
         {
-          "query": "spurs vs knicks",
+          "query": "colts",
           "rank": 10
         },
         {
-          "query": "zaire franklin",
+          "query": "titans vs raiders",
           "rank": 11
         },
         {
-          "query": "kyle monangai",
+          "query": "winter crow gatherings near homes",
           "rank": 12
         },
         {
-          "query": "texans vs eagles",
+          "query": "cardinals vs saints",
           "rank": 13
         },
         {
-          "query": "ssa 2027 benefit modifications",
+          "query": "rams vs seahawks",
           "rank": 14
         },
         {
-          "query": "rams",
+          "query": "hank williams jr.",
           "rank": 15
         },
         {
-          "query": "thunder vs timberwolves",
+          "query": "commanders",
           "rank": 16
         },
         {
-          "query": "nuggets vs warriors",
+          "query": "bengals",
           "rank": 17
         },
         {
-          "query": "heat vs celtics",
+          "query": "man utd vs nottm forest",
           "rank": 18
         },
         {
-          "query": "seahawks",
+          "query": "old farmer's almanac january forecast",
           "rank": 19
         },
         {
-          "query": "fast food open on christmas day",
+          "query": "nuggets vs warriors",
           "rank": 20
         },
         {
-          "query": "packers",
+          "query": "thunder vs timberwolves",
           "rank": 21
         },
         {
-          "query": "newcastle vs man city",
+          "query": "vikings game",
           "rank": 22
         },
         {
-          "query": "broncos",
+          "query": "playstation security warning ps5",
           "rank": 23
         },
         {
-          "query": "seahawks game",
+          "query": "vikings",
           "rank": 24
         },
         {
-          "query": "is mcdonald's open on christmas day",
+          "query": "ravens",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-26",
+      "sourceDate": "2026-12-27",
       "table": "top_terms",
       "terms": [
         {
-          "query": "bengals",
-          "rank": 1
-        },
-        {
-          "query": "illinois vs unc",
-          "rank": 3
-        },
-        {
-          "query": "trail blazers vs wizards",
-          "rank": 4
-        },
-        {
-          "query": "hornets vs hawks",
-          "rank": 5
-        },
-        {
-          "query": "virginia vs northwestern",
-          "rank": 6
-        },
-        {
-          "query": "jmu football",
+          "query": "thunder vs rockets",
           "rank": 7
         },
         {
-          "query": "hull vs liverpool",
+          "query": "carolina panthers vs pittsburgh steelers",
           "rank": 8
         },
         {
-          "query": "chase brown",
+          "query": "palace vs arsenal",
           "rank": 9
         },
         {
-          "query": "pacers vs jazz",
+          "query": "frank ocean new song",
           "rank": 10
         },
         {
-          "query": "nfl network",
+          "query": "drew allar",
           "rank": 11
         },
         {
-          "query": "demi moore christmas family photos",
-          "rank": 12
-        },
-        {
-          "query": "xbox game pass game removals",
+          "query": "jets vs patriots",
           "rank": 13
         },
         {
-          "query": "scott bakula designing women exit",
+          "query": "49ers - chiefs",
           "rank": 14
         },
         {
-          "query": "jessica biel",
+          "query": "patriots nfl standings",
           "rank": 15
         },
         {
-          "query": "anthony richardson",
+          "query": "steelers nfl standings",
           "rank": 16
         },
         {
-          "query": "uva football",
+          "query": "flyers vs blackhawks",
           "rank": 17
         },
         {
-          "query": "pelicans vs nets",
+          "query": "nets vs knicks",
           "rank": 18
         },
         {
-          "query": "nascar",
+          "query": "taylor swift",
           "rank": 19
         },
         {
-          "query": "mike gesicki",
+          "query": "livvy dunne",
           "rank": 20
         },
         {
-          "query": "commanders vs vikings",
+          "query": "ian thomas",
           "rank": 21
         },
         {
-          "query": "world juniors 2027",
+          "query": "nfl standings miami dolphins",
           "rank": 22
         },
         {
-          "query": "meghan markle christmas photo",
+          "query": "al-nassr vs al wasl",
           "rank": 23
         },
         {
-          "query": "marshall vs central mi",
+          "query": "pedro montero",
           "rank": 24
         },
         {
-          "query": "amazon action movie streaming success",
+          "query": "demarcus robinson",
           "rank": 25
         }
       ]

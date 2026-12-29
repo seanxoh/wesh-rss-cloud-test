@@ -6,23 +6,23 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-28T22:24:48.828Z",
-  "runId": "52398556525",
+  "capturedAt": "2026-12-29T07:01:13.978Z",
+  "runId": "52469114796",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 174793300,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-27",
+      "sourceDate": "2026-12-28",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "commanders vs vikings",
+          "query": "jaguars vs cowboys",
           "rank": 1
         },
         {
-          "query": "bengals vs colts",
+          "query": "49ers vs chiefs",
           "rank": 2
         },
         {
@@ -30,23 +30,23 @@
           "rank": 3
         },
         {
-          "query": "patriots vs jets",
+          "query": "titans vs raiders",
           "rank": 4
         },
         {
-          "query": "panthers vs steelers",
+          "query": "patriots vs jets",
           "rank": 5
         },
         {
-          "query": "49ers vs chiefs",
+          "query": "globule",
           "rank": 6
         },
         {
-          "query": "henley gray",
+          "query": "panthers vs steelers",
           "rank": 7
         },
         {
-          "query": "buccaneers vs falcons",
+          "query": "commanders vs vikings",
           "rank": 8
         },
         {
@@ -54,146 +54,174 @@
           "rank": 9
         },
         {
-          "query": "colts",
+          "query": "usps 2027 updates",
           "rank": 10
         },
         {
-          "query": "titans vs raiders",
+          "query": "cardinals vs saints",
           "rank": 11
         },
         {
-          "query": "winter crow gatherings near homes",
+          "query": "thunder vs rockets",
           "rank": 12
         },
         {
-          "query": "cardinals vs saints",
+          "query": "nets vs knicks",
           "rank": 13
         },
         {
-          "query": "rams vs seahawks",
+          "query": "jaguars",
           "rank": 14
         },
         {
-          "query": "hank williams jr.",
+          "query": "palace vs arsenal",
           "rank": 15
         },
         {
-          "query": "commanders",
+          "query": "cade klubnik",
           "rank": 16
         },
         {
-          "query": "bengals",
+          "query": "grizzlies vs lakers",
           "rank": 17
         },
         {
-          "query": "man utd vs nottm forest",
+          "query": "globule meaning",
           "rank": 18
         },
         {
-          "query": "old farmer's almanac january forecast",
+          "query": "morton's steakhouse",
           "rank": 19
         },
         {
-          "query": "nuggets vs warriors",
+          "query": "timberwolves vs warriors",
           "rank": 20
         },
         {
-          "query": "thunder vs timberwolves",
+          "query": "paul anka",
           "rank": 21
         },
         {
-          "query": "vikings game",
+          "query": "ravens",
           "rank": 22
         },
         {
-          "query": "playstation security warning ps5",
+          "query": "cuba",
           "rank": 23
         },
         {
-          "query": "vikings",
+          "query": "cowboys",
           "rank": 24
         },
         {
-          "query": "ravens",
+          "query": "american dream mall",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-27",
+      "sourceDate": "2026-12-28",
       "table": "top_terms",
       "terms": [
         {
-          "query": "thunder vs rockets",
+          "query": "why did the us attack cuba",
+          "rank": 1
+        },
+        {
+          "query": "army vs virginia tech",
+          "rank": 2
+        },
+        {
+          "query": "duke vs arizona",
+          "rank": 3
+        },
+        {
+          "query": "golden knights vs wild",
+          "rank": 4
+        },
+        {
+          "query": "zac brown",
+          "rank": 5
+        },
+        {
+          "query": "julian quiñones",
+          "rank": 6
+        },
+        {
+          "query": "yellowstone actor boots southerland",
           "rank": 7
         },
         {
-          "query": "carolina panthers vs pittsburgh steelers",
+          "query": "judge",
           "rank": 8
         },
         {
-          "query": "palace vs arsenal",
+          "query": "anna duggar christmas outfit",
           "rank": 9
         },
         {
-          "query": "frank ocean new song",
+          "query": "avengers doomsday post credits dinosaurs",
           "rank": 10
         },
         {
-          "query": "drew allar",
+          "query": "cancer",
           "rank": 11
         },
         {
-          "query": "jets vs patriots",
+          "query": "nora muchanic",
+          "rank": 12
+        },
+        {
+          "query": "aldi holiday hours jan 1",
           "rank": 13
         },
         {
-          "query": "49ers - chiefs",
+          "query": "gta patch",
           "rank": 14
         },
         {
-          "query": "patriots nfl standings",
+          "query": "camryn manheim",
           "rank": 15
         },
         {
-          "query": "steelers nfl standings",
+          "query": "goldie hawn winter wonderland house",
           "rank": 16
         },
         {
-          "query": "flyers vs blackhawks",
+          "query": "cobalt",
           "rank": 17
         },
         {
-          "query": "nets vs knicks",
+          "query": "lee white",
           "rank": 18
         },
         {
-          "query": "taylor swift",
+          "query": "netflix r-rated stranger things alternative",
           "rank": 19
         },
         {
-          "query": "livvy dunne",
+          "query": "kate middleton red manicure christmas",
           "rank": 20
         },
         {
-          "query": "ian thomas",
+          "query": "porto vs nacional",
           "rank": 21
         },
         {
-          "query": "nfl standings miami dolphins",
+          "query": "eagle",
           "rank": 22
         },
         {
-          "query": "al-nassr vs al wasl",
+          "query": "raul castro",
           "rank": 23
         },
         {
-          "query": "pedro montero",
+          "query": "texas lottery",
           "rank": 24
         },
         {
-          "query": "demarcus robinson",
+          "query": "guantanamo bay naval base",
           "rank": 25
         }
       ]

@@ -6,142 +6,35 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-29T19:55:23.321Z",
-  "runId": "52601309329",
+  "capturedAt": "2026-12-30T06:17:55.285Z",
+  "runId": "52693437678",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 169309116,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-28",
+      "sourceDate": "2026-12-29",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "jaguars vs cowboys",
+          "query": "eve brenner star trek actress",
           "rank": 1
         },
         {
-          "query": "49ers vs chiefs",
+          "query": "giants vs lions",
           "rank": 2
         },
         {
-          "query": "browns vs ravens",
+          "query": "lions vs giants",
           "rank": 3
-        },
-        {
-          "query": "titans vs raiders",
-          "rank": 4
-        },
-        {
-          "query": "patriots vs jets",
-          "rank": 5
         },
         {
           "query": "globule",
-          "rank": 6
-        },
-        {
-          "query": "panthers vs steelers",
-          "rank": 7
-        },
-        {
-          "query": "commanders vs vikings",
-          "rank": 8
-        },
-        {
-          "query": "chargers vs dolphins",
-          "rank": 9
-        },
-        {
-          "query": "usps 2027 updates",
-          "rank": 10
-        },
-        {
-          "query": "cardinals vs saints",
-          "rank": 11
-        },
-        {
-          "query": "thunder vs rockets",
-          "rank": 12
-        },
-        {
-          "query": "nets vs knicks",
-          "rank": 13
-        },
-        {
-          "query": "jaguars",
-          "rank": 14
-        },
-        {
-          "query": "palace vs arsenal",
-          "rank": 15
-        },
-        {
-          "query": "cade klubnik",
-          "rank": 16
-        },
-        {
-          "query": "grizzlies vs lakers",
-          "rank": 17
-        },
-        {
-          "query": "globule meaning",
-          "rank": 18
-        },
-        {
-          "query": "morton's steakhouse",
-          "rank": 19
-        },
-        {
-          "query": "timberwolves vs warriors",
-          "rank": 20
-        },
-        {
-          "query": "paul anka",
-          "rank": 21
-        },
-        {
-          "query": "ravens",
-          "rank": 22
-        },
-        {
-          "query": "cuba",
-          "rank": 23
-        },
-        {
-          "query": "cowboys",
-          "rank": 24
-        },
-        {
-          "query": "american dream mall",
-          "rank": 25
-        }
-      ]
-    },
-    {
-      "type": "TOP",
-      "sourceDate": "2026-12-28",
-      "table": "top_terms",
-      "terms": [
-        {
-          "query": "why did the us attack cuba",
-          "rank": 1
-        },
-        {
-          "query": "army vs virginia tech",
-          "rank": 2
-        },
-        {
-          "query": "duke vs arizona",
-          "rank": 3
-        },
-        {
-          "query": "golden knights vs wild",
           "rank": 4
         },
         {
-          "query": "zac brown",
+          "query": "jaguars vs cowboys",
           "rank": 5
         },
         {
@@ -149,79 +42,178 @@
           "rank": 6
         },
         {
-          "query": "yellowstone actor boots southerland",
+          "query": "warriors vs suns",
           "rank": 7
         },
         {
-          "query": "judge",
+          "query": "cavaliers vs celtics",
           "rank": 8
         },
         {
-          "query": "anna duggar christmas outfit",
+          "query": "east carolina vs south carolina",
           "rank": 9
         },
         {
-          "query": "avengers doomsday post credits dinosaurs",
+          "query": "ronnie stamey",
           "rank": 10
         },
         {
-          "query": "cancer",
+          "query": "morton's steakhouse",
           "rank": 11
         },
         {
-          "query": "nora muchanic",
+          "query": "army vs virginia tech",
           "rank": 12
         },
         {
-          "query": "aldi holiday hours jan 1",
+          "query": "duke vs arizona",
           "rank": 13
         },
         {
-          "query": "gta patch",
+          "query": "monday night football",
           "rank": 14
         },
         {
-          "query": "camryn manheim",
+          "query": "2027 cola increase social security",
           "rank": 15
         },
         {
-          "query": "goldie hawn winter wonderland house",
+          "query": "draymond green",
           "rank": 16
         },
         {
-          "query": "cobalt",
+          "query": "timberwolves vs warriors",
           "rank": 17
         },
         {
-          "query": "lee white",
+          "query": "timberwolves vs nuggets",
           "rank": 18
         },
         {
-          "query": "netflix r-rated stranger things alternative",
+          "query": "why did trump attack cuba",
           "rank": 19
         },
         {
-          "query": "kate middleton red manicure christmas",
+          "query": "anthony davis",
           "rank": 20
         },
         {
-          "query": "porto vs nacional",
+          "query": "76ers vs clippers",
           "rank": 21
         },
         {
-          "query": "eagle",
+          "query": "gta patch",
           "rank": 22
         },
         {
-          "query": "raul castro",
+          "query": "jaguars",
           "rank": 23
         },
         {
-          "query": "texas lottery",
+          "query": "jj mccarthy",
           "rank": 24
         },
         {
-          "query": "guantanamo bay naval base",
+          "query": "dow jones",
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "type": "TOP",
+      "sourceDate": "2026-12-29",
+      "table": "top_terms",
+      "terms": [
+        {
+          "query": "everton vs man city",
+          "rank": 3
+        },
+        {
+          "query": "oklahoma st vs clemson",
+          "rank": 4
+        },
+        {
+          "query": "spurs vs brighton",
+          "rank": 5
+        },
+        {
+          "query": "gta 6 update leak",
+          "rank": 6
+        },
+        {
+          "query": "fidel castro daughter",
+          "rank": 7
+        },
+        {
+          "query": "hull vs leeds",
+          "rank": 8
+        },
+        {
+          "query": "ricky morton",
+          "rank": 9
+        },
+        {
+          "query": "matt milano",
+          "rank": 10
+        },
+        {
+          "query": "jordan poole",
+          "rank": 11
+        },
+        {
+          "query": "ncis",
+          "rank": 12
+        },
+        {
+          "query": "spider man brand new day",
+          "rank": 13
+        },
+        {
+          "query": "east carolina football",
+          "rank": 14
+        },
+        {
+          "query": "barry cutler",
+          "rank": 15
+        },
+        {
+          "query": "fidelity investments",
+          "rank": 16
+        },
+        {
+          "query": "harry potter series actor recast",
+          "rank": 17
+        },
+        {
+          "query": "emilie kiser trigg drowning",
+          "rank": 18
+        },
+        {
+          "query": "sarah spain",
+          "rank": 19
+        },
+        {
+          "query": "canelo unfinished business rematch",
+          "rank": 20
+        },
+        {
+          "query": "fault",
+          "rank": 21
+        },
+        {
+          "query": "state emergencies following cyber attacks",
+          "rank": 22
+        },
+        {
+          "query": "benfica vs sporting",
+          "rank": 23
+        },
+        {
+          "query": "sitcom",
+          "rank": 24
+        },
+        {
+          "query": "pablo lyle",
           "rank": 25
         }
       ]

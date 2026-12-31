@@ -6,214 +6,210 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-30T19:28:43.519Z",
-  "runId": "52823588682",
+  "capturedAt": "2026-12-31T06:14:51.060Z",
+  "runId": "52914301680",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 166154374,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-29",
+      "sourceDate": "2026-12-30",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "eve brenner star trek actress",
+          "query": "power grid emergency",
           "rank": 1
         },
         {
-          "query": "giants vs lions",
+          "query": "draymond green",
           "rank": 2
         },
         {
-          "query": "lions vs giants",
+          "query": "electrical grid",
           "rank": 3
         },
         {
-          "query": "globule",
+          "query": "louisville vs auburn",
           "rank": 4
         },
         {
-          "query": "jaguars vs cowboys",
+          "query": "erythritol stroke risk study",
           "rank": 5
         },
         {
-          "query": "julian quiñones",
+          "query": "tigris",
           "rank": 6
         },
         {
-          "query": "warriors vs suns",
+          "query": "wight meaning",
           "rank": 7
         },
         {
-          "query": "cavaliers vs celtics",
+          "query": "houston vs oregon",
           "rank": 8
         },
         {
-          "query": "east carolina vs south carolina",
+          "query": "rockets vs lakers",
           "rank": 9
         },
         {
-          "query": "ronnie stamey",
+          "query": "wight",
           "rank": 10
         },
         {
-          "query": "morton's steakhouse",
+          "query": "oklahoma st vs clemson",
           "rank": 11
         },
         {
-          "query": "army vs virginia tech",
+          "query": "tigris meaning",
           "rank": 12
         },
         {
-          "query": "duke vs arizona",
+          "query": "anthony davis",
           "rank": 13
         },
         {
-          "query": "monday night football",
+          "query": "east carolina vs south carolina",
           "rank": 14
         },
         {
-          "query": "2027 cola increase social security",
+          "query": "penn state vs kentucky",
           "rank": 15
         },
         {
-          "query": "draymond green",
+          "query": "giants vs lions",
           "rank": 16
         },
         {
-          "query": "timberwolves vs warriors",
+          "query": "eve brenner star trek actress",
           "rank": 17
         },
         {
-          "query": "timberwolves vs nuggets",
+          "query": "skye meaning",
           "rank": 18
         },
         {
-          "query": "why did trump attack cuba",
+          "query": "norbert putnam",
           "rank": 19
         },
         {
-          "query": "anthony davis",
+          "query": "spurs vs grizzlies",
           "rank": 20
         },
         {
-          "query": "76ers vs clippers",
+          "query": "donnie walsh lived life fullest",
           "rank": 21
         },
         {
-          "query": "gta patch",
+          "query": "76ers vs kings",
           "rank": 22
         },
         {
-          "query": "jaguars",
+          "query": "man utd vs sunderland",
           "rank": 23
         },
         {
-          "query": "jj mccarthy",
+          "query": "warriors vs suns",
           "rank": 24
         },
         {
-          "query": "dow jones",
+          "query": "heat vs mavericks",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-29",
+      "sourceDate": "2026-12-30",
       "table": "top_terms",
       "terms": [
         {
-          "query": "everton vs man city",
-          "rank": 3
-        },
-        {
-          "query": "oklahoma st vs clemson",
+          "query": "aston villa vs liverpool",
           "rank": 4
         },
         {
-          "query": "spurs vs brighton",
+          "query": "fulham vs arsenal",
           "rank": 5
         },
         {
-          "query": "gta 6 update leak",
+          "query": "ipswich town vs chelsea",
           "rank": 6
         },
         {
-          "query": "fidel castro daughter",
+          "query": "nikita kucherov",
           "rank": 7
         },
         {
-          "query": "hull vs leeds",
+          "query": "power grid emergency declared",
           "rank": 8
         },
         {
-          "query": "ricky morton",
+          "query": "lil tony",
           "rank": 9
         },
         {
-          "query": "matt milano",
+          "query": "newcastle vs nottm forest",
           "rank": 10
         },
         {
-          "query": "jordan poole",
+          "query": "jesse legree",
           "rank": 11
         },
         {
-          "query": "ncis",
+          "query": "capitals vs islanders",
           "rank": 12
         },
         {
-          "query": "spider man brand new day",
+          "query": "pedro pascal film flop",
           "rank": 13
         },
         {
-          "query": "east carolina football",
+          "query": "fiesta bowl",
           "rank": 14
         },
         {
-          "query": "barry cutler",
+          "query": "palace vs bournemouth",
           "rank": 15
         },
         {
-          "query": "fidelity investments",
+          "query": "aaron rodgers",
           "rank": 16
         },
         {
-          "query": "harry potter series actor recast",
+          "query": "estados unidos",
           "rank": 17
         },
         {
-          "query": "emilie kiser trigg drowning",
+          "query": "rocco becht",
           "rank": 18
         },
         {
-          "query": "sarah spain",
+          "query": "diógenes vinicius da silva",
           "rank": 19
         },
         {
-          "query": "canelo unfinished business rematch",
+          "query": "stetson bennett",
           "rank": 20
         },
         {
-          "query": "fault",
+          "query": "six kings slam",
           "rank": 21
         },
         {
-          "query": "state emergencies following cyber attacks",
+          "query": "california vs unc",
           "rank": 22
         },
         {
-          "query": "benfica vs sporting",
+          "query": "coventry vs brentford",
           "rank": 23
         },
         {
-          "query": "sitcom",
+          "query": "premier league standings",
           "rank": 24
         },
         {
-          "query": "pablo lyle",
+          "query": "lindsay clancy",
           "rank": 25
         }
       ]

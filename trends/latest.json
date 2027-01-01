@@ -6,39 +6,39 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2026-12-31T23:33:47.607Z",
-  "runId": "53056083163",
+  "capturedAt": "2027-01-01T06:49:03.169Z",
+  "runId": "53102831970",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 167493456,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-30",
+      "sourceDate": "2026-12-31",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "power grid emergency",
+          "query": "utah vs miami",
           "rank": 1
         },
         {
-          "query": "draymond green",
+          "query": "miami vs utah",
           "rank": 2
         },
         {
-          "query": "electrical grid",
+          "query": "florida vs nebraska",
           "rank": 3
         },
         {
-          "query": "louisville vs auburn",
+          "query": "tigris",
           "rank": 4
         },
         {
-          "query": "erythritol stroke risk study",
+          "query": "power grid emergency",
           "rank": 5
         },
         {
-          "query": "tigris",
+          "query": "wight",
           "rank": 6
         },
         {
@@ -46,170 +46,174 @@
           "rank": 7
         },
         {
-          "query": "houston vs oregon",
+          "query": "penn state vs kentucky",
           "rank": 8
         },
         {
-          "query": "rockets vs lakers",
+          "query": "louisville vs auburn",
           "rank": 9
         },
         {
-          "query": "wight",
+          "query": "tigris meaning",
           "rank": 10
         },
         {
-          "query": "oklahoma st vs clemson",
+          "query": "spurs vs hornets",
           "rank": 11
         },
         {
-          "query": "tigris meaning",
+          "query": "rockets vs warriors",
           "rank": 12
         },
         {
-          "query": "anthony davis",
+          "query": "skye meaning",
           "rank": 13
         },
         {
-          "query": "east carolina vs south carolina",
+          "query": "disco fries",
           "rank": 14
         },
         {
-          "query": "penn state vs kentucky",
+          "query": "76ers vs suns",
           "rank": 15
         },
         {
-          "query": "giants vs lions",
+          "query": "knicks vs jazz",
           "rank": 16
         },
         {
-          "query": "eve brenner star trek actress",
+          "query": "rockets vs lakers",
           "rank": 17
         },
         {
-          "query": "skye meaning",
+          "query": "celtics vs bulls",
           "rank": 18
         },
         {
-          "query": "norbert putnam",
+          "query": "utah football",
           "rank": 19
         },
         {
-          "query": "spurs vs grizzlies",
+          "query": "donnie walsh lived life fullest",
           "rank": 20
         },
         {
-          "query": "donnie walsh lived life fullest",
+          "query": "electrical grid",
           "rank": 21
         },
         {
-          "query": "76ers vs kings",
+          "query": "miami football",
           "rank": 22
         },
         {
-          "query": "man utd vs sunderland",
+          "query": "spurs vs grizzlies",
           "rank": 23
         },
         {
-          "query": "warriors vs suns",
+          "query": "new year's eve",
           "rank": 24
         },
         {
-          "query": "heat vs mavericks",
+          "query": "kroger store closures 2026 list",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-30",
+      "sourceDate": "2026-12-31",
       "table": "top_terms",
       "terms": [
         {
-          "query": "aston villa vs liverpool",
+          "query": "usc vs ole miss",
+          "rank": 2
+        },
+        {
+          "query": "clippers vs cavaliers",
           "rank": 4
         },
         {
-          "query": "fulham vs arsenal",
+          "query": "nuggets vs timberwolves",
           "rank": 5
         },
         {
-          "query": "ipswich town vs chelsea",
+          "query": "james pearce jr",
           "rank": 6
         },
         {
-          "query": "nikita kucherov",
+          "query": "bucks vs hawks",
           "rank": 7
         },
         {
-          "query": "power grid emergency declared",
+          "query": "smu vs ucla",
           "rank": 8
         },
         {
-          "query": "lil tony",
+          "query": "walmart new years eve hours",
           "rank": 9
         },
         {
-          "query": "newcastle vs nottm forest",
+          "query": "magic vs pacers",
           "rank": 10
         },
         {
-          "query": "jesse legree",
+          "query": "kevin sobieski",
           "rank": 11
         },
         {
-          "query": "capitals vs islanders",
+          "query": "gta 6 new patch",
           "rank": 12
         },
         {
-          "query": "pedro pascal film flop",
+          "query": "smu",
           "rank": 13
         },
         {
-          "query": "fiesta bowl",
+          "query": "hurricanes vs red wings",
           "rank": 14
         },
         {
-          "query": "palace vs bournemouth",
+          "query": "blues vs golden knights",
           "rank": 15
         },
         {
-          "query": "aaron rodgers",
+          "query": "january social security payment schedule",
           "rank": 16
         },
         {
-          "query": "estados unidos",
+          "query": "capitals vs blue jackets",
           "rank": 17
         },
         {
-          "query": "rocco becht",
+          "query": "canadiens vs lightning",
           "rank": 18
         },
         {
-          "query": "diógenes vinicius da silva",
+          "query": "sandra bullock",
           "rank": 19
         },
         {
-          "query": "stetson bennett",
+          "query": "penguins vs senators",
           "rank": 20
         },
         {
-          "query": "six kings slam",
+          "query": "upcoming green card changes 2027",
           "rank": 21
         },
         {
-          "query": "california vs unc",
+          "query": "glorilla",
           "rank": 22
         },
         {
-          "query": "coventry vs brentford",
+          "query": "nets vs kings",
           "rank": 23
         },
         {
-          "query": "premier league standings",
+          "query": "miniseries",
           "rank": 24
         },
         {
-          "query": "lindsay clancy",
+          "query": "winter classic 2026",
           "rank": 25
         }
       ]

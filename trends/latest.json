@@ -6,23 +6,23 @@
     "dmaId": 534,
     "dmaName": "Orlando-Daytona Beach-Melbourne FL"
   },
-  "capturedAt": "2027-01-01T19:48:57.049Z",
-  "runId": "53190374930",
+  "capturedAt": "2027-01-02T06:04:51.940Z",
+  "runId": "53257805762",
   "source": "Google Trends",
   "granularity": "daily",
-  "bytesProcessed": 0,
+  "bytesProcessed": 174719678,
   "lists": [
     {
       "type": "RISING",
-      "sourceDate": "2026-12-31",
+      "sourceDate": "2027-01-01",
       "table": "top_rising_terms",
       "terms": [
         {
-          "query": "utah vs miami",
+          "query": "ravens vs bengals",
           "rank": 1
         },
         {
-          "query": "miami vs utah",
+          "query": "iowa vs notre dame",
           "rank": 2
         },
         {
@@ -30,190 +30,194 @@
           "rank": 3
         },
         {
-          "query": "tigris",
+          "query": "andy cohen",
           "rank": 4
         },
         {
-          "query": "power grid emergency",
+          "query": "spurs vs hornets",
           "rank": 5
         },
         {
-          "query": "wight",
+          "query": "social security overpayment benefits stopped",
           "rank": 6
         },
         {
-          "query": "wight meaning",
+          "query": "ball drop",
           "rank": 7
         },
         {
-          "query": "penn state vs kentucky",
+          "query": "byu vs georgia",
           "rank": 8
         },
         {
-          "query": "louisville vs auburn",
+          "query": "usc vs ole miss",
           "rank": 9
         },
         {
-          "query": "tigris meaning",
+          "query": "new years countdown",
           "rank": 10
         },
         {
-          "query": "spurs vs hornets",
+          "query": "knicks vs suns",
           "rank": 11
         },
         {
-          "query": "rockets vs warriors",
+          "query": "lakers vs pelicans",
           "rank": 12
         },
         {
-          "query": "skye meaning",
+          "query": "baylor vs missouri",
           "rank": 13
         },
         {
-          "query": "disco fries",
+          "query": "rockets vs warriors",
           "rank": 14
         },
         {
-          "query": "76ers vs suns",
+          "query": "where to watch the ball drop",
           "rank": 15
         },
         {
-          "query": "knicks vs jazz",
+          "query": "happy new year 2027",
           "rank": 16
         },
         {
-          "query": "rockets vs lakers",
+          "query": "wynonna judd",
           "rank": 17
         },
         {
-          "query": "celtics vs bulls",
+          "query": "countdown to 2027",
           "rank": 18
         },
         {
-          "query": "utah football",
+          "query": "bengals",
           "rank": 19
         },
         {
-          "query": "donnie walsh lived life fullest",
+          "query": "knicks vs jazz",
           "rank": 20
         },
         {
-          "query": "electrical grid",
+          "query": "chaka khan",
           "rank": 21
         },
         {
-          "query": "miami football",
+          "query": "spurs vs wizards",
           "rank": 22
         },
         {
-          "query": "spurs vs grizzlies",
+          "query": "heat vs thunder",
           "rank": 23
         },
         {
-          "query": "new year's eve",
+          "query": "happy new year",
           "rank": 24
         },
         {
-          "query": "kroger store closures 2026 list",
+          "query": "clippers vs cavaliers",
           "rank": 25
         }
       ]
     },
     {
       "type": "TOP",
-      "sourceDate": "2026-12-31",
+      "sourceDate": "2027-01-01",
       "table": "top_terms",
       "terms": [
         {
-          "query": "usc vs ole miss",
-          "rank": 2
+          "query": "georgia football",
+          "rank": 1
         },
         {
-          "query": "clippers vs cavaliers",
+          "query": "cj carr",
+          "rank": 3
+        },
+        {
+          "query": "leeds vs everton",
           "rank": 4
         },
         {
-          "query": "nuggets vs timberwolves",
+          "query": "wake forest",
           "rank": 5
         },
         {
-          "query": "james pearce jr",
+          "query": "is costco open today",
           "rank": 6
         },
         {
-          "query": "bucks vs hawks",
+          "query": "bear bachmeier",
           "rank": 7
         },
         {
-          "query": "smu vs ucla",
+          "query": "jeff bezos ai workweek predictions",
           "rank": 8
         },
         {
-          "query": "walmart new years eve hours",
+          "query": "bruins vs blackhawks",
           "rank": 9
         },
         {
-          "query": "magic vs pacers",
+          "query": "panthers vs predators",
           "rank": 10
         },
         {
-          "query": "kevin sobieski",
+          "query": "the twin netflix",
           "rank": 11
         },
         {
-          "query": "gta 6 new patch",
+          "query": "brendan dassey",
           "rank": 12
         },
         {
-          "query": "smu",
+          "query": "flyers vs sharks",
           "rank": 13
         },
         {
-          "query": "hurricanes vs red wings",
+          "query": "social security payroll rules 2027",
           "rank": 14
         },
         {
-          "query": "blues vs golden knights",
+          "query": "marcus freeman",
           "rank": 15
         },
         {
-          "query": "january social security payment schedule",
+          "query": "the rookie 2027 release news",
           "rank": 16
         },
         {
-          "query": "capitals vs blue jackets",
+          "query": "flash flood warning",
           "rank": 17
         },
         {
-          "query": "canadiens vs lightning",
+          "query": "gunner stockton",
           "rank": 18
         },
         {
-          "query": "sandra bullock",
+          "query": "box truck explosion nyc",
           "rank": 19
         },
         {
-          "query": "penguins vs senators",
+          "query": "notre dame football schedule",
           "rank": 20
         },
         {
-          "query": "upcoming green card changes 2027",
+          "query": "arthur sales",
           "rank": 21
         },
         {
-          "query": "glorilla",
+          "query": "theme park closes after years",
           "rank": 22
         },
         {
-          "query": "nets vs kings",
+          "query": "historical drama",
           "rank": 23
         },
         {
-          "query": "miniseries",
+          "query": "ncaa football games today",
           "rank": 24
         },
         {
-          "query": "winter classic 2026",
+          "query": "mcu r-rated film avengers doomsday",
           "rank": 25
         }
       ]
